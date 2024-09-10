@@ -1,1 +1,1 @@
-Welcome to the Chunk Pickerd Wiki!
+Welcome to the Chunk Picker Wiki!
