@@ -4,10 +4,10 @@ There is also a [quickguide](./Getting-Started#quickguide) at the bottom of this
 
 ## Contents
 
-1. [In-Game Account](./Getting-Started.md#in-game-account)
-2. [Region Locker Plugin](./Getting-Started.md#region-locker-plugin)
-3. [Chunk Picker V2 Map](./Getting-Started.md#chunk-picker-v2-map)
-4. [Quickguide](./Getting-Started.md#quickguide)
+1. [In-Game Account](./Getting-Started#in-game-account)
+2. [Region Locker Plugin](./Getting-Started#region-locker-plugin)
+3. [Chunk Picker V2 Map](./Getting-Started#chunk-picker-v2-map)
+4. [Quickguide](./Getting-Started#quickguide)
 
 ## In-Game Account
 Setting up your Oldschool Runescape account is very straightforward, and it will be set up exactly like a normal ironman account. This section of the guide mostly exists for completeness-sake.
