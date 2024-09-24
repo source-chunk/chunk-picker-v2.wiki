@@ -4,6 +4,6 @@
 * [Features][features]
 
 [home]: ./Home
-[getting-started]: ./Getting Started
+[getting-started]: ./Getting-Started
 [faq]: ./FAQ
 [features]: ./Features
