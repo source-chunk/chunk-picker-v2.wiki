@@ -33,14 +33,10 @@ Runelite is a 3rd-party client that allows you to play Oldschool Runescape with 
 
 After Runelite is installed, open the Plugin Hub via the sidebar, then install the Region Locker plugin.
 
-<center>
-    <figure>
-        <img src="images/region_locker_hub.PNG" alt="Runelite's Plugin Hub"/>
-        <figcaption><i>Region Locker in the Plugin Hub</i></figcaption>
-    </figure>
-</center>
-
-
+<p align="center">
+  <img src="images/region_locker_hub.PNG">
+  <i>Region Locker in the Plugin Hub</i>
+</p>
 
 Once installed, navigate back to your installed plugins tab and make sure both the Region Locker plugin and the Region Locker GPU plugin are turned on. The Region Locker GPU plugin is the plugin that will darken locked chunks visually in the game. **The Region Locker GPU plugin will not work if any other GPU plugins are turned on, including the default GPU plugin, the 117 HD plugin, or any other GPU-type plugin.**
 
