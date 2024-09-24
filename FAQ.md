@@ -13,7 +13,7 @@ This page will attempt to answer some common questions and problems that people 
 7. [I saw someone else's map that had cool icons of a skull or a star on different chunks, how do I add these to my map?](./FAQ#7-i-saw-someone-elses-map-that-had-cool-icons-of-a-skull-or-a-star-on-different-chunks-how-do-i-add-these-to-my-map)
 8. [How do I backlog a task that I can't/don't want to do?](./FAQ#8-how-do-i-backlog-a-task-that-i-cantdont-want-to-do)
 9. [I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old map Chunk Picker map is?](./FAQ#9-im-trying-to-join-the-onechunkclan-and-i-need-a-14-days-old-map-to-join-how-do-i-check-how-old-map-chunk-picker-map-is)
-10. [I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?](./FAQ#10-i-used-random-event-lamps-to-lamp-one-of-my-skills-up-how-do-i-tell-the-website-that-ive-done-this-so-it-starts-showing-me-tasks-for-this-skill)
+10. [I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?](./FAQ#lamps)
 11. [Why is the website telling me to do this task?](./FAQ#11-why-is-the-website-telling-me-to-do-this-task)
 
 ***
@@ -71,7 +71,9 @@ You can check how old your map is by clicking the cogwheel icon at the top-right
 
 If you haven't already joined, consider joining the OneChunkClan ingame!
 
-## 10. I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?
+<h1 id="lamps">
+10. I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?
+</h1>
 To set a skill that you have passively leveled (i.e. a skill that you have leveled via random event lamps), open the Activity Info window via the blue Activity Info button at the top-middle of your screen. On the skills tab, scroll to the skill in question and click the edit icon next to the skill. In the window that opens, enter the level you have lamped to in the top Passive Leveling input, then click Save Levels and Calculate Tasks via the button at the top of your Active Tasks. Doing this might present you with more Active Tasks, depending on what training methods you may now have unlocked and what tasks are now doable.
 
 ## 11. Why is the website telling me to do this task?
