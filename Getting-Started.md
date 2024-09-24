@@ -40,6 +40,8 @@ After Runelite is installed, open the Plugin Hub via the sidebar, then install t
     </figure>
 </center>
 
+
+
 Once installed, navigate back to your installed plugins tab and make sure both the Region Locker plugin and the Region Locker GPU plugin are turned on. The Region Locker GPU plugin is the plugin that will darken locked chunks visually in the game. **The Region Locker GPU plugin will not work if any other GPU plugins are turned on, including the default GPU plugin, the 117 HD plugin, or any other GPU-type plugin.**
 
 ### Configuration
