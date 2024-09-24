@@ -1,13 +1,13 @@
 This page will serve as a guide for getting started on a new chunk account, and will cover setting up your account in-game, setting up the Region Locker plugin for Runelite, and setting up your Chunk Picker V2 map.
 
-There is also a [quickguide](./Getting Started.md#quickguide) at the bottom of this page.
+There is also a [quickguide](./Getting-Started.md#quickguide) at the bottom of this page.
 
 ## Contents
 
-1. [In-Game Account](./Getting Started.md#in-game-account)
-2. [Region Locker Plugin](./Getting Started.md#region-locker-plugin)
-3. [Chunk Picker V2 Map](./Getting Started.md#chunk-picker-v2-map)
-4. [Quickguide](./Getting Started.md#quickguide)
+1. [In-Game Account](./Getting-Started.md#in-game-account)
+2. [Region Locker Plugin](./Getting-Started.md#region-locker-plugin)
+3. [Chunk Picker V2 Map](./Getting-Started.md#chunk-picker-v2-map)
+4. [Quickguide](./Getting-Started.md#quickguide)
 
 ## In-Game Account
 Setting up your Oldschool Runescape account is very straightforward, and it will be set up exactly like a normal ironman account. This section of the guide mostly exists for completeness-sake.
