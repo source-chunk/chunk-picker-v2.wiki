@@ -71,9 +71,9 @@ You can check how old your map is by clicking the cogwheel icon at the top-right
 
 If you haven't already joined, consider joining the OneChunkClan ingame!
 
-<h1 id="lamps">
+<h2 id="lamps">
 10. I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?
-</h1>
+</h2>
 To set a skill that you have passively leveled (i.e. a skill that you have leveled via random event lamps), open the Activity Info window via the blue Activity Info button at the top-middle of your screen. On the skills tab, scroll to the skill in question and click the edit icon next to the skill. In the window that opens, enter the level you have lamped to in the top Passive Leveling input, then click Save Levels and Calculate Tasks via the button at the top of your Active Tasks. Doing this might present you with more Active Tasks, depending on what training methods you may now have unlocked and what tasks are now doable.
 
 ## 11. Why is the website telling me to do this task?
