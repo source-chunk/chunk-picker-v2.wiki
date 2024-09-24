@@ -1,6 +1,6 @@
 This page will serve as a guide for getting started on a new chunk account, and will cover setting up your account in-game, setting up the Region Locker plugin for Runelite, and setting up your Chunk Picker V2 map.
 
-There is also a [quickguide](./Getting-Started.md#quickguide) at the bottom of this page.
+There is also a [quickguide](./Getting-Started#quickguide) at the bottom of this page.
 
 ## Contents
 
