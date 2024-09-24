@@ -5,7 +5,7 @@ This page will attempt to answer some common questions and problems that people 
 ## Questions:
 
 1. [What do I do if I can't reach something within my chunks?](./FAQ#1-what-do-i-do-if-i-can-t-reach-something-within-my-chunks)
-2. [There's a monster that spawns outside of my chunks and wanders into them sometimes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable?](./FAQ#2-there-s-a-monster-that-spawns-outside-of-my-chunks-and-wanders-into-them-sometimes-how-do-i-tell-the-website-that-i-can-kill-this-monster-and-to-consider-drops-from-it-obtainable)
+2. [There's a monster that spawns outside of my chunks and wanders into them sometimes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable?](./FAQ#2-theres-a-monster-that-spawns-outside-of-my-chunks-and-wanders-into-them-sometimes-how-do-i-tell-the-website-that-i-can-kill-this-monster-and-to-consider-drops-from-it-obtainable)
 3. [When rolling my next chunk, what counts as a rollable chunk? Do boats count as a valid way to roll a chunk?](./FAQ#3-when-rolling-my-next-chunk-what-counts-as-a-rollable-chunk-do-boats-count-as-a-valid-way-to-roll-a-chunk)
 4. [The website is telling me to do a bunch of tasks related to Slayer, but my current Slayer task is one that I can't do. How do I tell the website that I can't train Slayer currently?](./FAQ#4-the-website-is-telling-me-to-do-a-bunch-of-tasks-related-to-slayer-but-my-current-slayer-task-is-one-that-i-can-t-do-how-do-i-tell-the-website-that-i-can-t-train-slayer-currently)
 5. [What is the difference between Vanilla, Xtreme, and Supremes Rules?](./FAQ#5-what-is-the-difference-between-vanilla-xtreme-and-supremes-rules)
