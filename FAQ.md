@@ -11,7 +11,7 @@ This page will attempt to answer some common questions and problems that people 
 5. [What is the difference between Vanilla, Xtreme, and Supremes Rules?](./FAQ#5-what-is-the-difference-between-vanilla-xtreme-and-supremes-rules)
 6. [The website is telling me to do a task for a certain skill, but I don't know how I can train that skill within my chunks. How do I check how I am able to train that skill?](./FAQ#6-the-website-is-telling-me-to-do-a-task-for-a-certain-skill-but-i-dont-know-how-i-can-train-that-skill-within-my-chunks-how-do-i-check-how-i-am-able-to-train-that-skill)
 7. [I saw someone else's map that had cool icons of a skull or a star on different chunks, how do I add these to my map?](./FAQ#7-i-saw-someone-elses-map-that-had-cool-icons-of-a-skull-or-a-star-on-different-chunks-how-do-i-add-these-to-my-map)
-8. [How do I backlog a task that I can't/don't want to do?](./FAQ#8-how-do-i-backlog-a-task-that-i-cant-dont-want-to-do)
+8. [How do I backlog a task that I can't/don't want to do?](./FAQ#8-how-do-i-backlog-a-task-that-i-cantdont-want-to-do)
 9. [I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old map Chunk Picker map is?](./FAQ#9-im-trying-to-join-the-onechunkclan-and-i-need-a-14-days-old-map-to-join-how-do-i-check-how-old-map-chunk-picker-map-is)
 10. [I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?](./FAQ#10-i-used-random-event-lamps-to-lamp-one-of-my-skills-up-how-do-i-tell-the-website-that-ive-done-this-so-it-starts-showing-me-tasks-for-this-skill)
 11. [Why is the website telling me to do this task?](./FAQ#11-why-is-the-website-telling-me-to-do-this-task)
