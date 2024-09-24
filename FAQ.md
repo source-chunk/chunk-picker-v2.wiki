@@ -66,7 +66,7 @@ If you need to backlog a bunch of tasks that all stem from a single source, like
 
 If you need to backlog a single task, click the sliders icon next to the task in your Active Tasks, then click Backlog in the menu that appears. You can unbacklog this task at any point in the future by opening the Backlog Panel just below your Active Tasks, clicking the sliders icon next to the task in question, and clicking Unbacklog in the menu that appears.
 
-## 9. I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old map Chunk Picker map is?
+## 9. I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old my Chunk Picker map is?
 You can check how old your map is by clicking the cogwheel icon at the top-right of your screen, then selecting Chunk-Roll History in the dropdown. At the bottom of the window that opens is the date that your chunk picker map was created.
 
 If you haven't already joined, consider joining the OneChunkClan ingame!
