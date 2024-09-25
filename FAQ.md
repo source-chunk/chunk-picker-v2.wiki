@@ -32,7 +32,7 @@ If Chunk Sections still didn't help, you can Backlog Source the monster or objec
 <h2 id="wandering-monsters">
 2. There's a monster that spawns outside of my chunks and wanders into them sometimes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable?
 </h2>
-First of all, understand that most chunkers do not consider monsters that wander into your chunks, but spawn outside them, as not required content. If you choose to want to include them, you're free to do so though! To add a wandering monster, click the 'Manually Add To My Chunks' button, on the right-side of your screen below your Active Tasks. Click the 'Items/Monsters/NPCs/Objects/Shops' text, then type the monster's name into the text box. Click the check-box next to it, close the window, and click the 'Calculate Tasks' button at the top of your Active Tasks panel.
+First of all, understand that most chunkers do not consider monsters that wander into your chunks, but spawn outside them, as required content. If you choose to want to include them, you're free to do so though! To add a wandering monster, click the 'Manually Add To My Chunks' button, on the right-side of your screen below your Active Tasks. Click the 'Items/Monsters/NPCs/Objects/Shops' text, then type the monster's name into the text box. Click the check-box next to it, close the window, and click the 'Calculate Tasks' button at the top of your Active Tasks panel.
 
 <h2 id="rollable-chunks">
 3. When rolling my next chunk, what counts as a rollable chunk? Do boats count as a valid way to roll a chunk?
