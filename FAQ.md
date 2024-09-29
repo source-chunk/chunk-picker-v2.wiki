@@ -15,6 +15,7 @@ This page will attempt to answer some common questions and problems that people 
 9. [I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old map Chunk Picker map is?](#map-age)
 10. [I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?](#lamps)
 11. [Why is the website telling me to do this task?](#details)
+12. [How do I tell the website that I made an exception to complete a quest before going to my starting chunk (Priest in Peril, Children of the Sun, Druidic Ritual, etc.)?](#quest-exceptions)
 
 ***
 
@@ -98,3 +99,8 @@ To set a skill that you have passively leveled (i.e. a skill that you have level
 11. Why is the website telling me to do this task?
 <h2>
 While it would be impossible to answer why a task is being shown for every specific task, a good place to start looking to understand is Task Details. Task Details can be viewed by clicking the sliders icon next to the chunk, then selecting Details in the menu that appears. This window will show how you have access to the items and objects and more needed for the task, and will hopefully illuminate how the task is doable within your chunks.
+
+<h2 id="quest-exceptions">
+12. How do I tell the website that I made an exception to complete a quest before going to my starting chunk (Priest in Peril, Children of the Sun, Druidic Ritual, etc.)?
+</h2>
+If you've made an exception to complete a quest outside your chunks, make sure you manually add the quest to your map so that the website can calculate your tasks accordingly. This can be done by clicking the "Manually Add To My Chunks" text below your Active Tasks, clicking the "Tasks" text, and then checking-off the task for completing the quest in question. After doing so, recalculate your Active Tasks and you're good to go! The website will now know that you've done this quest outside your chunks, and will give you tasks accordingly.
