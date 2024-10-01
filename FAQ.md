@@ -97,7 +97,7 @@ To set a skill that you have passively leveled (i.e. a skill that you have level
 
 <h2 id="details">
 11. Why is the website telling me to do this task?
-<h2>
+</h2>
 While it would be impossible to answer why a task is being shown for every specific task, a good place to start looking to understand is Task Details. Task Details can be viewed by clicking the sliders icon next to the chunk, then selecting Details in the menu that appears. This window will show how you have access to the items and objects and more needed for the task, and will hopefully illuminate how the task is doable within your chunks.
 
 <h2 id="quest-exceptions">
