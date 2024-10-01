@@ -1,0 +1,3 @@
+## Unlocked/Selected Chunks Count
+
+The Unlocked/Selected Chunks Count panel is a small panel in the bottom-left corner of the screen. It lists the number of chunks currently unlocked on your map on the first line, and the number of chunks marked as rollable (or 'selected') on your map on the second line. Chunks that are not walkable or accessible in any way that are unlocked or selected still count towards these totals. If using the 'Roll2' setting, chunks that have been selected for Roll2 also count towards the selected total.
