@@ -18,7 +18,7 @@ The information tabs in the panel currently consist of:
   * A list of notable game objects and their quantities within the chunk. Includes most left-click interactable objects, as well as other objects that can be interacted with in some way (like a well or a fire).
 * **Quest progression**
   * A list of quests that have steps within the chunk. Only includes explicit steps of a quest, not just quests that you must travel through the chunk to do. Quests in **bold** indicate that that quest starts within the chunk, and quests not in bold indicate that the quest just has a step within the chunk.
-  * Clicking the 'i' icon next to a quest will open the Quest Info panel for that quest.
+  * Clicking the 'i' icon next to a quest will open the [Quest Info](./Quest-Info) panel for that quest.
 * **Clue steps**
   * A count of the number of clues doable in the chunk, separated by clue tier. These counts do not take into account if the clue step is doable yet, since it is only a count of how many are in the chunk.
 * **Connected areas**
