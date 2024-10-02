@@ -6,5 +6,6 @@ This page serves as a hub to view specific features of the Chunk Picker. Select 
 2. [Unlocked/Selected Chunks Count](./Chunks-Count)
 3. [Chunk Info](./Chunk-Info)
 4. [Chunk Rolling Buttons](./Chunk-Rolling-Buttons)
+5. [Quest Info](./Quest-Info)
 
 _More features documentation coming soon!_
