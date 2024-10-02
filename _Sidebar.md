@@ -6,6 +6,7 @@
   * [Unlocked/Selected Chunks Count][chunks-count]
   * [Chunk Info][chunk-info]
   * [Chunk Rolling Buttons][chunk-rolling-buttons]
+  * [Quest Info][quest-info]
 
 [home]: ./Home
 [getting-started]: ./Getting-Started
@@ -15,3 +16,4 @@
 [chunks-count]: ./Chunks-Count
 [chunk-info]: ./Chunk-Info
 [chunk-rolling-buttons]: ./Chunk-Rolling-Buttons
+[quest-info]: ./Quest-Info
