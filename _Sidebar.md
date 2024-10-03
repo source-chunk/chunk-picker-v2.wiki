@@ -7,6 +7,7 @@
   * [Chunk Info][chunk-info]
   * [Chunk Rolling Buttons][chunk-rolling-buttons]
   * [Quest Info][quest-info]
+  * [Current BIS][current-bis]
 
 [home]: ./Home
 [getting-started]: ./Getting-Started
@@ -17,3 +18,4 @@
 [chunk-info]: ./Chunk-Info
 [chunk-rolling-buttons]: ./Chunk-Rolling-Buttons
 [quest-info]: ./Quest-Info
+[current-bis]: ./Current-BIS
