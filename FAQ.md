@@ -109,4 +109,5 @@ If you've made an exception to complete a quest outside your chunks, make sure y
 <h2 id="unreachable-monsters">
 13. There's a monster that spawns within my chunks that typically isn't reachable (blocked from me by a fence or similar), but I have magic/range combat and telegrab runes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable via telegrab?
 </h2>
-The chunk picker is intentionally not including this monster within your chunks because it is typically unreachable by standard means. Some people choose to allow monsters that can be ranged and their drops telegrabbed, while others don't, so the decision is left up to you. If you do want to add a monster that is out-of-reach to your tasks, follow the steps listed in the [answer to question 2](#wandering-monsters)
+
+The chunk picker is intentionally not including this monster within your chunks because it is typically unreachable by standard means. Some people choose to allow monsters that can be ranged and their drops telegrabbed, while others don't, so the decision is left up to you. If you do want to add a monster that is out-of-reach to your tasks, follow the steps listed in the [answer to question 2](#wandering-monsters).
