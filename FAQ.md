@@ -16,6 +16,7 @@ This page will attempt to answer some common questions and problems that people 
 10. [I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?](#lamps)
 11. [Why is the website telling me to do this task?](#details)
 12. [How do I tell the website that I made an exception to complete a quest before going to my starting chunk (Priest in Peril, Children of the Sun, Druidic Ritual, etc.)?](#quest-exceptions)
+13. [There's a monster that spawns within my chunks that typically isn't reachable (blocked from me by a fence or similar), but I have magic/range combat and telegrab runes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable via telegrab?](#unreachable-monsters)
 
 ***
 
@@ -104,3 +105,8 @@ While it would be impossible to answer why a task is being shown for every speci
 12. How do I tell the website that I made an exception to complete a quest before going to my starting chunk (Priest in Peril, Children of the Sun, Druidic Ritual, etc.)?
 </h2>
 If you've made an exception to complete a quest outside your chunks, make sure you manually add the quest to your map so that the website can calculate your tasks accordingly. This can be done by clicking the "Manually Add To My Chunks" text below your Active Tasks, clicking the "Tasks" text, and then checking-off the task for completing the quest in question. After doing so, recalculate your Active Tasks and you're good to go! The website will now know that you've done this quest outside your chunks, and will give you tasks accordingly.
+
+<h2 id="unreachable-monsters">
+13. There's a monster that spawns within my chunks that typically isn't reachable (blocked from me by a fence or similar), but I have magic/range combat and telegrab runes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable via telegrab?
+</h2>
+The chunk picker is intentionally not including this monster within your chunks because it is typically unreachable by standard means. Some people choose to allow monsters that can be ranged and their drops telegrabbed, while others don't, so the decision is left up to you. If you do want to add a monster that is out-of-reach to your tasks, follow the steps listed in the [answer to question 2](#wandering-monsters)
