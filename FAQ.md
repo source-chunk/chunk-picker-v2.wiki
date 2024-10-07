@@ -67,7 +67,7 @@ When picking rules for your account, it's recommended that you pick a ruleset th
 
 <h2 id="training-methods">
 6. The website is telling me to do a task for a certain skill, but I don't know how I can train that skill within my chunks. How do I check how I am able to train that skill?
-<h2>
+</h2>
 Open the Activity Info window via the 'Activity Info' blue button at the top-middle of your screen. Click the 'Skills' tab if not already selected, scroll down to the skill in question, and click the 'View Methods' text to view your training methods. You can also click the (i) button ⓘ to view how you are able to do that training method specifically.
 
 <h2 id="stickers">
