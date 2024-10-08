@@ -12,7 +12,7 @@ This page will attempt to answer some common questions and problems that people 
 6. [The website is telling me to do a task for a certain skill, but I don't know how I can train that skill within my chunks. How do I check how I am able to train that skill?](#training-methods)
 7. [I saw someone else's map that had cool icons of a skull or a star on different chunks, how do I add these to my map?](#stickers)
 8. [How do I backlog a task that I can't/don't want to do?](#backlog)
-9. [I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old map Chunk Picker map is?](#map-age)
+9. [I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old my Chunk Picker map is?](#map-age)
 10. [I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?](#lamps)
 11. [Why is the website telling me to do this task?](#details)
 12. [How do I tell the website that I made an exception to complete a quest before going to my starting chunk (Priest in Peril, Children of the Sun, Druidic Ritual, etc.)?](#quest-exceptions)
