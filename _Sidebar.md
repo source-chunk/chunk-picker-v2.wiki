@@ -1,4 +1,4 @@
-* [Introduction][home]
+* [Introduction][./Home]
 * [Getting Started Guide][getting-started]
 * [Frequently Asked Questions][faq]
 * [Features][features]
@@ -8,6 +8,7 @@
   * [Chunk Rolling Buttons][chunk-rolling-buttons]
   * [Quest Info][quest-info]
   * [Current BIS][current-bis]
+  * [Add Additional Equipment][add-additional-equipment]
 
 [home]: ./Home
 [getting-started]: ./Getting-Started
@@ -19,3 +20,4 @@
 [chunk-rolling-buttons]: ./Chunk-Rolling-Buttons
 [quest-info]: ./Quest-Info
 [current-bis]: ./Current-BIS
+[add-additional-equipment]: ./Add-Additional-Equipment
