@@ -14,16 +14,24 @@ The current collection of tabs include:
 
 ### Skills tab
 
+
 ### Quests tab
+
 
 ### Skills tab
 
+
 ### Diaries tab
+
 
 ### Slayer tab
 
+
 ### Construction tab
+
 
 ### Clues tab
 
+
 ### Shooting Stars tab
+
