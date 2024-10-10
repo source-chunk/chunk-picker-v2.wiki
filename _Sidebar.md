@@ -1,4 +1,4 @@
-* [Introduction][./Home]
+* [Introduction](./Home)
 * [Getting Started Guide][getting-started]
 * [Frequently Asked Questions][faq]
 * [Features][features]
