@@ -8,5 +8,6 @@ This page serves as a hub to view specific features of the Chunk Picker. Select 
 4. [Chunk Rolling Buttons](./Chunk-Rolling-Buttons)
 5. [Quest Info](./Quest-Info)
 6. [Current BIS](./Current-BIS)
+7. [Add Additional Equipment](./Add-Additional-Equipment)
 
 _More features documentation coming soon!_
