@@ -34,4 +34,4 @@ The current collection of tabs include:
 
 
 ### Shooting Stars tab
-
+The shooting stars tab is a fairly simple tab about the [Shooting Stars](https://oldschool.runescape.wiki/w/Shooting_Stars) Distraction and Diversion. The stars are split up into regions, and the tab will display how many star landing sites within each region you have access to within your unlocked chunks. This accounts for chunk sections and quests as well.
