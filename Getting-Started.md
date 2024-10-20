@@ -1,4 +1,4 @@
-This page will serve as a guide for getting started on a new chunk account, and will cover setting up your account in-game, setting up the Region Locker plugin for Runelite, and setting up your Chunk Picker V2 map.
+This page will serve as a guide for getting started on a new chunk account, and will cover setting up your account in-game, setting up the Region Locker plugin and Chunk Tasks plugin for Runelite, and setting up your Chunk Picker V2 map.
 
 There is also a [quickguide](#quickguide) at the bottom of this page.
 
@@ -6,8 +6,9 @@ There is also a [quickguide](#quickguide) at the bottom of this page.
 
 1. [In-Game Account](#in-game-account)
 2. [Region Locker Plugin](#region-locker-plugin)
-3. [Chunk Picker V2 Map](#chunk-picker-v2-map)
-4. [Quickguide](#quickguide)
+3. [Chunk Tasks Plugin](#chunk-tasks-plugin)
+4. [Chunk Picker V2 Map](#chunk-picker-v2-map)
+5. [Quickguide](#quickguide)
 
 ## In-Game Account
 Setting up your Oldschool Runescape account is very straightforward, and it will be set up exactly like a normal ironman account. This section of the guide mostly exists for completeness-sake.
@@ -54,7 +55,32 @@ The Region Locker plugin configurations can mostly be left alone as well, but if
 </p>
 <br />
 
-To unlock a chunk within the plugin, log in to the game and open your world map, then shift+left-click the chunk you want to unlock twice. ALternatively, you can enter the Chunk ID into the plugin configuration sidebar to unlock a chunk.
+To unlock a chunk within the plugin, log in to the game and open your world map, then shift+left-click the chunk you want to unlock twice. Alternatively, you can enter the Chunk ID into the plugin configuration sidebar to unlock a chunk.
+
+## Chunk Tasks Plugin
+The Chunk Tasks plugin for Runelite is an optional addition that allows your chunk tasks from the Chunk Picker website to be imported into Runelite. The plugin is still in active development, so there may be some issues with it still. Currently, the plugin is only available through Runelite, so any of the official clients, any other 3rd-party clients, and the mobile client are all unsupported right now.
+
+### Installation
+Runelite is a 3rd-party client that allows you to play Oldschool Runescape with helpful client-side optimizations and plugins. The client is fully supported and allowed by Jagex, and is linked on their homepage in the sidebar. If you don't have Runelite, it can be downloaded from [their site](https://runelite.net/), or through the Jagex launcher.
+
+After Runelite is installed, open the Plugin Hub via the sidebar, then install the Chunk Tasks plugin.
+
+<p align="center">
+  <img src="[images/region_locker_hub.PNG](https://github.com/user-attachments/assets/7fab0c3d-be8c-4012-8524-bee0eabc891c)">
+  <div align="center"><i>Chunk Tasks in the Plugin Hub</i></div>
+</p>
+<br />
+
+Once installed, navigate back to your installed plugins tab and make sure the Chunk Tasks plugin is turned on.
+
+### Configuration
+To configure the plugin, click the gear icon next to the plugin in your installed plugins tab.
+
+The Chunk Tasks plugin configurations are fairly simple, and the main settings you'll need to modify is the entry for Chunk Picker Map Code. In the entry box, enter your Chunk Picker V2 mapcode, which is the 3-4 letters at the top of your Chunk Picker V2 map. If you haven't created a Chunk Picker map yet, come back to this step after completing the Getting Started guide. **Make sure you enter your mapcode in all lowercase into the plugin configuration**.
+
+After setting up the plugin, open the plugin's side panel via the Curved Bone icon just below the Configurations wrench icon. Once in the panel, clicking the green refresh icon will fetch your chunk tasks from your Chunk Picker V2 map. If these tasks are not up-to-date, you'll need to log in to your Chunk Picker V2 map and recalculate your Active Tasks, then refresh the tasks in the plugin again.
+
+The tasks in the plugin should be auto-detected when they complete for the most part, and can also be manually checked-off if they don't. Any tasks that are completed in the plugin do not transfer to your real Chunk Picker map, and will need to be manually checked-off on the website as well.
 
 ## Chunk Picker V2 Map
 The Chunk Picker V2 site is a website with many, many features, only some of which will be covered briefly in this guide. To learn more about the other features in-depth, visit the Features pages on this wiki, or visit the FAQ section of the wiki for common problems.
