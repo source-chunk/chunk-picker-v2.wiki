@@ -66,7 +66,7 @@ Runelite is a 3rd-party client that allows you to play Oldschool Runescape with 
 After Runelite is installed, open the Plugin Hub via the sidebar, then install the Chunk Tasks plugin.
 
 <p align="center">
-  <img src="[images/region_locker_hub.PNG](https://github.com/user-attachments/assets/7fab0c3d-be8c-4012-8524-bee0eabc891c)">
+  <img src="https://github.com/user-attachments/assets/7fab0c3d-be8c-4012-8524-bee0eabc891c">
   <div align="center"><i>Chunk Tasks in the Plugin Hub</i></div>
 </p>
 <br />
