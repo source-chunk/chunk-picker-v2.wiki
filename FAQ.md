@@ -17,6 +17,7 @@ This page will attempt to answer some common questions and problems that people 
 11. [Why is the website telling me to do this task?](#details)
 12. [How do I tell the website that I made an exception to complete a quest before going to my starting chunk (Priest in Peril, Children of the Sun, Druidic Ritual, etc.)?](#quest-exceptions)
 13. [There's a monster that spawns within my chunks that typically isn't reachable (blocked from me by a fence or similar), but I have magic/range combat and telegrab runes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable via telegrab?](#unreachable-monsters)
+14. [I want to test something on my map (test-roll a chunk, change some of my rules, etc.). Is there a way to do this without messing up my map?](#test-mode)
 
 ***
 
@@ -111,3 +112,11 @@ If you've made an exception to complete a quest outside your chunks, make sure y
 </h2>
 
 The chunk picker is intentionally not including this monster within your chunks because it is typically unreachable by standard means. Some people choose to allow monsters that can be ranged and their drops telegrabbed, while others don't, so the decision is left up to you. If you do want to add a monster that is out-of-reach to your tasks, follow the steps listed in the [answer to question 2](#wandering-monsters).
+
+<h2 id="test-mode">
+14. I want to test something on my map (test-roll a chunk, change some of my rules, etc.). Is there a way to do this without messing up my map?
+</h2>
+
+The chunk picker has a feature exactly for this actually! The feature is called Sandbox Mode, and enabling it lets you play around with your map, change rules, roll chunks, or anything else that you want to do! When in Sandbox Mode, none of your changes are saved, so it is perfect for doing something to your map that you don't want to actually keep.
+
+Sandbox Mode can be enabled by clicking the cogwheel icon at the top-right of your screen, then selecting Sandbox Mode in the dropdown. Sandbox Mode can be disabled in the same way, or by pressing the Esc key.
