@@ -22,7 +22,11 @@ The current collection of tabs include:
 
 
 ### Diaries tab
+The diaries tab displays all Achievement Diaries and their completion status. Each diary area is separated from each other, as well as each tier of diary. If Fossil Island Achievements are enabled, those will also appear in this tab at the bottom. If Combat Achievements are enabled, those will also appear in this tab at the bottom.
 
+Each tier of each diary will be colored based on its completion status: green = fully completed, yellow = partially completed, uncolored = not started. Each tier can be clicked to open the Diary Steps window, which will show which specific steps of the specific diary tier you've completed.
+
+If a diary tier is completed, a small "xp" button will appear at the top-right corner of the diary tier button. Clicking the "xp" button will open the XP Reward window, which allows you to assign/reassign the xp reward from claiming the diary tier. The button will be yellow if the xp is currently unassigned, and white if it has already been assigned.
 
 ### Slayer tab
 The slayer tab is a dual-purpose tab related to the Slayer skill. The first purpose is to Slayer Lock yourself, if you receive a task from a slayer master that you're unable to do within your unlocked chunks. The second one is a calculator that calculates which slayer tasks you're able to do from each slayer master given your currently unlocked chunks.
