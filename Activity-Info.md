@@ -25,10 +25,30 @@ The current collection of tabs include:
 
 
 ### Slayer tab
+The slayer tab is a dual-purpose tab related to the Slayer skill. The first purpose is to Slayer Lock yourself, if you receive a task from a slayer master that you're unable to do within your unlocked chunks. The second one is a calculator that calculates which slayer tasks you're able to do from each slayer master given your currently unlocked chunks.
 
+At the top of the tab, the text will indicate if Slayer is currently locked or not locked. If it is locked, it will also list which monster it is locked by currently.
+
+If Slayer is not locked, there will also be a button to Lock Slayer. When it is clicked, the Slayer Locker window will open, which can be used to lock the skill.
+
+If Slayers is locked, there will be two buttons. The first will be to Manually Unlock the skill, which will make Slayer not locked anymore. The second is a Change Locked Monster button, which, when clicked, will open the Slayer Locker window, and allow you to redefine which monster is blocking you currently.
+
+If Slayer is locked by a specific monster, when that monster is unlocked in any way, and tasks are calculated, Slayer will automatically detect this and unlock itself.
+
+On the lower half of the tab is the Slayer Task Calculator, which will calculate which slayer tasks you're currently able to do for each slayer master within your unlocked chunks. Note that the table will only populate with slayer masters that you have access to (this is based off of the "Receive a Slayer assignment from master XYZ in location ABC" tasks. If you have these tasks backlogged, the respective master will not appear in this table).
+
+There are options to enter your current Combat and Slayer levels, which influence what tasks you're able to be assigned. You are also able to select if you told slayer masters to ignore your combat level when assigning tasks, as well as if you unlocked the free ability for Krystilia to assign Slayer-related monsters for her tasks.
+
+Clicking the Calculate Doable Tasks button will populate the table below with any unlocked slayer masters and their number of doable tasks. This calculation takes into account tasks that are unassignable to you, as well as any of the options mentioned in the previous paragraph, and the weightings of all tasks. Clicking the "i" icon at the end of a row will open the Slayer Master Info window for that slayer master. This window will allow you to view all the tasks assigned by that master, colored by if the task is doable, not doable, or not assignable.
 
 ### Construction tab
+The construction tab is a very simple tab that only exists to lock the Mahogany Homes minigame if you're unable to do the task you've been assigned due to it being in a locked chunk. At the top of the tab, the text will indicate if the minigame is currently locked or not locked. If it is locked, it will also list which chunk it is locked by currently.
 
+If Mahogany Homes is not locked, there will also be a button to Lock Mahogany Homes. When it is clicked, the Mahogany Homes Locker window will open, which can be used to lock the minigame.
+
+If Mahogany Homes is locked, there will be two buttons. The first will be to Manually Unlock the minigame, which will make the minigame not locked anymore. The second is a Change Locked Chunk button, which, when clicked, will open the Mahogany Homes Locker window, and allow you to redefine which chunk is blocking you currently.
+
+If Mahogany Homes is locked by a specific chunk, when that chunk is unlocked and tasks are calculated, Mahogany Homes will automatically detect this and unlock itself.
 
 ### Clues tab
 The clues tab is a tab dedicated to clue scrolls and which clue steps are doable within your unlocked chunks. The table on this tab shows a breakdown per tier of doable steps and completion chance.
