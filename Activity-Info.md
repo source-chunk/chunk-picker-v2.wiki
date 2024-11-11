@@ -20,6 +20,8 @@ The quests tab displays all Quests and their completion status. Each quest will 
 
 If a quest is completed, and rewards choosable xp as a reward, a small "xp" button will appear at the top-right corner of the quest button. Clicking the "xp" button will open the XP Reward window, which allows you to assign/reassign the xp reward from completing the quest. The button will be yellow if the xp is currently unassigned, and white if it has already been assigned.
 
+There is also a target icon next to every quest in this tab. When the icon is clicked, the [Quest Info](./Quest-Info) panel for that quest is opened.
+
 ### Diaries tab
 The diaries tab displays all Achievement Diaries and their completion status. Each diary area is separated from each other, as well as each tier of diary. If Fossil Island Achievements are enabled, those will also appear in this tab at the bottom. If Combat Achievements are enabled, those will also appear in this tab at the bottom.
 
