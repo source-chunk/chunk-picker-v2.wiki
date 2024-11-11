@@ -16,15 +16,14 @@ The current collection of tabs include:
 
 
 ### Quests tab
+The quests tab displays all Quests and their completion status. Each quest will be colored based on its completion status: green = fully completed, yellow = partially completed, uncolored = not started. Each quest can also be clicked to open the Quest Steps window, which will show which steps of the specific quest you've completed.
 
-
-### Skills tab
-
+If a quest is completed, and rewards choosable xp as a reward, a small "xp" button will appear at the top-right corner of the quest button. Clicking the "xp" button will open the XP Reward window, which allows you to assign/reassign the xp reward from completing the quest. The button will be yellow if the xp is currently unassigned, and white if it has already been assigned.
 
 ### Diaries tab
 The diaries tab displays all Achievement Diaries and their completion status. Each diary area is separated from each other, as well as each tier of diary. If Fossil Island Achievements are enabled, those will also appear in this tab at the bottom. If Combat Achievements are enabled, those will also appear in this tab at the bottom.
 
-Each tier of each diary will be colored based on its completion status: green = fully completed, yellow = partially completed, uncolored = not started. Each tier can be clicked to open the Diary Steps window, which will show which specific steps of the specific diary tier you've completed.
+Each tier of each diary will be colored based on its completion status: green = fully completed, yellow = partially completed, uncolored = not started. Each tier can also be clicked to open the Diary Steps window, which will show which specific steps of the specific diary tier you've completed.
 
 If a diary tier is completed, a small "xp" button will appear at the top-right corner of the diary tier button. Clicking the "xp" button will open the XP Reward window, which allows you to assign/reassign the xp reward from claiming the diary tier. The button will be yellow if the xp is currently unassigned, and white if it has already been assigned.
 
