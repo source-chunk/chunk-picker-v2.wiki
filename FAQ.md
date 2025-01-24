@@ -55,6 +55,8 @@ Again, it is very common for chunkers to make their own rules for this though, s
 
 You can tell the website that you are 'Slayer Locked', aka have a Slayer task that you can't do and therefore can't train Slayer, via the Activity Info window. This window is opened via the Activity Info blue button at the top-middle of your map. Click the tab with the Slayer icon in the window that pops up, then click the 'Lock Slayer' text. Select the task that you were assigned, enter your current Slayer level, the click Lock Slayer. Closing the window and clicking the 'Calculate Tasks' button at the top of your Active Tasks should remove any requirements related to Slayer above your current level!
 
+As for undoing this action, and 'unlocking' Slayer again once you're able to complete your assigned Slayer task, the solution is quite easy. If you've set up your Slayer Lock correctly, and you roll a chunk that allows you to do your Slayer task, the Slayer Lock should automatically unlock by itself and start showing you Slayer skill tasks again. If it doesn't happen automatically, or you decide to skip your Slayer task at any point and get a doable task, you can also manually unlock Slayer by going back to the same window.
+
 Do note that this won't work with some tasks, usually related to Slayer-Only caves or Slayer Point unlocks, since the website won't know if you had done them before becoming Slayer Locked or not. For these tasks, usually Backlogging the monster or task itself will work fine.
 
 <h2 id="rulesets">
