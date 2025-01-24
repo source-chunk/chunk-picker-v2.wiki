@@ -4,4 +4,4 @@ The Quest Info panel is a panel that contains a list of chunks required to compl
 The panel includes:
 * The name of the quest at the top
 * A 'Highlight all' button just below the name. Clicking this button will cause all chunks in the list to visually glow on the map.
-* A list of each chunk needed for the quest. Clicking the name of the chunk will scroll the screen to that chunk and cause it to visually glow (does not work for non-overworld areas. Clicking the target icon next to a chunk will scroll the screen to that chunk and open the [Chunk Info](./Chunk-Info) window for it.
+* A list of each chunk needed for the quest. Clicking the name of the chunk will scroll the screen to that chunk and cause it to visually glow (does not work for non-overworld areas). Clicking the target icon next to a chunk will scroll the screen to that chunk and open the [Chunk Info](./Chunk-Info) window for it.
