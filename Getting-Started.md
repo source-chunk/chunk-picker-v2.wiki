@@ -83,7 +83,7 @@ After setting up the plugin, open the plugin's side panel via the Curved Bone ic
 The tasks in the plugin should be auto-detected when they complete for the most part, and can also be manually checked-off if they don't. Any tasks that are completed in the plugin do not transfer to your real Chunk Picker map, and will need to be manually checked-off on the website as well.
 
 ## Chunk Picker V2 Map
-The Chunk Picker V2 site is a website with many, many features, only some of which will be covered briefly in this guide. To learn more about the other features in-depth, visit the Features pages on this wiki, or visit the FAQ section of the wiki for common problems.
+The Chunk Picker V2 site is a website with many, many features, only some of which will be covered briefly in this guide. To learn more about the other features in-depth, visit the [Features](./Features) pages on this wiki, or visit the [FAQ](./FAQ) section of the wiki for common problems.
 
 ### Map Creation
 Start by heading to [https://source-chunk.github.io/chunk-picker-v2](https://source-chunk.github.io/chunk-picker-v2/) and clicking the "New Map" button. Create a password for your map that fits the criteria. **Do not lose this password**, as you will be unable to login to your map and you'll need to make a new map if you do. Once you've entered your password, click the "Create Map" button and click the link to go to your new map. **Make sure you don't lose this link** (it's recommended to bookmark this page).
@@ -99,7 +99,7 @@ If you haven't decided on a starting chunk yet, now is the time to do so. Browse
 
 If any tasks seem incorrect to you, make sure your Rules are set-up the way you'd like them to be. Your Rules can usually be customized in a way to make your tasks how you want them to be. If you've done so, and you believe the tasks are factually incorrect or just wrong, you can submit a [Bug Report](https://docs.google.com/forms/d/e/1FAIpQLSdmSyeMPMjuDxPrDKQHbCjJe0bXQOUwPYvyTeY_mrF-UrtmCQ/viewform?usp=sf_link) and let me know what you think is broken so I can fix it.
 
-After checking off all your Active Tasks, it'll be time to roll a new chunk! You can mark other chunks as rollable by left-clicking each chunk; this will result in them turning green and being given a big number in the middle. After marking all the chunks you want as rollable, click the Pick Chunk button at the top-left of the map (or the Roll 2 button if you chose that setting) and do it all again with your new chunkadded to your area!
+After checking off all your Active Tasks, it'll be time to roll a new chunk! You can mark other chunks as rollable by left-clicking each chunk; this will result in them turning green and being given a big number in the middle. After marking all the chunks you want as rollable, click the Pick Chunk button at the top-left of the map (or the Roll 2 button if you chose that setting) and do it all again with your new chunk added to your area!
 
 ### Tips & Tricks
 While I won't list out every feature of the website here, I will provide a couple of the most useful ones below:
