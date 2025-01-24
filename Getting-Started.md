@@ -121,9 +121,9 @@ Please also see the [FAQ](./FAQ) for even more common problems and their solutio
 4. Download [Runelite](https://runelite.net/) if you don't have it already.
 5. Install the Region Locker plugin and turn it on. Unlock your starting chunk by shift-clicking the chunk on the world map.
 6. Optionally install the Chunk Tasks plugin and turn it on. Adjust the configurations appropriately.
-6. Go to [https://source-chunk.github.io/chunk-picker-v2](https://source-chunk.github.io/chunk-picker-v2/) and create a new map.
-7. Go through the introduction window, then select your Chunk Rules (and customize them as needed).
-8. Unlock your starting chunk, and mark other chunks as rollable, both by left-clicking chunks on the map.
-9. Click the "Calculate Tasks" button at the top of your Active Tasks panel, select the sections of your chunk you have access to (if asked).
-10. Check off tasks on the map as you complete them in-game, then click the "Pick Chunk" button when all tasks are checked-off.
-11. Repeat the process of checking off tasks and rolling a new chunk until your whole map is unlocked.
+7. Go to [https://source-chunk.github.io/chunk-picker-v2](https://source-chunk.github.io/chunk-picker-v2/) and create a new map.
+8. Go through the introduction window, then select your Chunk Rules (and customize them as needed).
+9. Unlock your starting chunk, and mark other chunks as rollable, both by left-clicking chunks on the map.
+10. Click the "Calculate Tasks" button at the top of your Active Tasks panel, select the sections of your chunk you have access to (if asked).
+11. Check off tasks on the map as you complete them in-game, then click the "Pick Chunk" button when all tasks are checked-off.
+12. Repeat the process of checking off tasks and rolling a new chunk until your whole map is unlocked.
