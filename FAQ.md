@@ -24,6 +24,7 @@ This page will attempt to answer some common questions and problems that people 
 <h2 id="unreachable">
 1. What do I do if I can't reach something within my chunks?
 </h2>
+
 Firstly, make sure that the website hasn't already accounted for you not being able to reach it (many times it already has). You can check if something like a monster or object is part of your map by clicking the magnifying glass icon 🔍 at the top-left of your map, and then searching for the monster or object to see if it shows up. It will also tell you where you have access to it within your chunks!
 
 If you've verified that the monster or object not being reachable is not accounted for by the website already, your next step should be to verify that you've selected your Chunk Sections properly. Sections are parts of a single chunk, typically separated by something like a river, a fence, or terrain. If you're only able to access part of your chunk, and something in another part of the chunk is unreachable, it's likely that your Chunk Sections are messed up. Luckily, this is an easy fix!
@@ -35,11 +36,13 @@ If Chunk Sections still didn't help, you can Backlog Source the monster or objec
 <h2 id="wandering-monsters">
 2. There's a monster that spawns outside of my chunks and wanders into them sometimes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable?
 </h2>
+
 First of all, understand that most chunkers do not consider monsters that wander into your chunks, but spawn outside them, as required content. If you choose to want to include them, you're free to do so though! To add a wandering monster, click the 'Manually Add To My Chunks' button, on the right-side of your screen below your Active Tasks. Click the 'Items/Monsters/NPCs/Objects/Shops' text, then type the monster's name into the text box. Click the check-box next to it, close the window, and click the 'Calculate Tasks' button at the top of your Active Tasks panel.
 
 <h2 id="rollable-chunks">
 3. When rolling my next chunk, what counts as a rollable chunk? Do boats count as a valid way to roll a chunk?
 </h2>
+
 What counts as a rollable chunk is entirely up to you! Part of playing a chunk account is making it your own, and having your own rules that make sense to you. So, if you want boats to count as rollable chunks, or teleport locations, or canoe destinations, or want to roll random chunks every roll, do it!
 
 That being said, if you want to follow the "typical" way a chunker rolls, most chunker roll the same way. Chunks are typically marked as rollable if they are an adjacent, walkable chunk from one of your currently unlocked chunks. This doesn't include chunks that aren't walkable at all, like black void chunks or ocean chunks (until Sailing at least...), or chunks that aren't walkable from your current chunks (usually because of a wall or fence or similar blocking your path). For islands, the entrance to the island (usually the destination chunk of a boat) is marked as rollable once the starting chunk of the boat is unlocked. For example, for Entrana to be rollable, the Port Sarim chunk with the boat to Entrana must first be unlocked, and then the Entrana chunk with the docks is rollable. Typically this only applies to chunks that would otherwise not be reachable, mainly islands, and not to chunks that could eventually be walked to after unlocking enough chunks. This rules out things like taking a Charter ship from Port Sarim to Catherby, since you'll be able to unlock Catherby by walking to it eventually. This also rules out unlocking multiple entrances to an island, like rolling both the Musa Point dock by boat and the Brimhaven dock by boat (once one of the two is rolled, the other one should no longer be rollable).
@@ -49,6 +52,7 @@ Again, it is very common for chunkers to make their own rules for this though, s
 <h2 id="slayer-locking">
 4. The website is telling me to do a bunch of tasks related to Slayer, but my current Slayer task is one that I can't do. How do I tell the website that I can't train Slayer currently?
 </h2>
+
 You can tell the website that you are 'Slayer Locked', aka have a Slayer task that you can't do and therefore can't train Slayer, via the Activity Info window. This window is opened via the Activity Info blue button at the top-middle of your map. Click the tab with the Slayer icon in the window that pops up, then click the 'Lock Slayer' text. Select the task that you were assigned, enter your current Slayer level, the click Lock Slayer. Closing the window and clicking the 'Calculate Tasks' button at the top of your Active Tasks should remove any requirements related to Slayer above your current level!
 
 Do note that this won't work with some tasks, usually related to Slayer-Only caves or Slayer Point unlocks, since the website won't know if you had done them before becoming Slayer Locked or not. For these tasks, usually Backlogging the monster or task itself will work fine.
@@ -56,6 +60,7 @@ Do note that this won't work with some tasks, usually related to Slayer-Only cav
 <h2 id="rulesets">
 5. What is the difference between Vanilla, Xtreme, and Supremes Rules?
 </h2>
+
 There are many differences between the 3 rulesets:
 
 For Vanilla rules, almost everything specific to a chunk is involved in a chunk task, although not always to the highest ability. Vanillas don't include Skillcapes or Collection Logs, but still require items to be gotten if they are a Best In Slot, or are involved in another chunk task. Vanillas also require skills to have a primary training method within their chunks before tasks of that skill are required, which usually involves having a somewhat standard training method.
@@ -69,16 +74,19 @@ When picking rules for your account, it's recommended that you pick a ruleset th
 <h2 id="training-methods">
 6. The website is telling me to do a task for a certain skill, but I don't know how I can train that skill within my chunks. How do I check how I am able to train that skill?
 </h2>
+
 Open the Activity Info window via the 'Activity Info' blue button at the top-middle of your screen. Click the 'Skills' tab if not already selected, scroll down to the skill in question, and click the 'View Methods' text to view your training methods. You can also click the (i) button ⓘ to view how you are able to do that training method specifically.
 
 <h2 id="stickers">
 7. I saw someone else's map that had cool icons of a skull or a star on different chunks, how do I add these to my map?
 </h2>
+
 These are Chunk Stickers! You can add a sticker to any chunk by hovering a chunk with your mouse, holding the Ctrl key, and clicking the tag icon 🏷️ that appears. You can also change the color or the icon from here, or set a note that will appear when you hover + Ctrl over the sticker on your map!
 
 <h2 id="backlog">
 8. How do I backlog a task that I can't/don't want to do?
 </h2>
+
 If you find yourself backlogging many tasks, you might want to change your Rules to better fit your playstyle. Setting better rules to suit how you play is the easiest way to prevent having to backlog tasks, and makes everything easier in the long run.
 
 If you need to backlog a bunch of tasks that all stem from a single source, like a shop or monster, you can instead just Backlog Source that source! Navigate to the Backlog panel on the right-side of the screen below Active Tasks, and click the 'Backlog Source' button at the top of the panel. Choose the monster or shop or whatever source you want to Backlog, click the check-box, close the window, and click the 'Calculate Tasks' button at the top of your Active Tasks panel. Remember to un-backlog this source if you decide it shouldn't be backlogged at some point in the future!
@@ -88,6 +96,7 @@ If you need to backlog a single task, click the sliders icon next to the task in
 <h2 id="map-age">
 9. I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old my Chunk Picker map is?
 </h2>
+
 You can check how old your map is by clicking the cogwheel icon at the top-right of your screen, then selecting Chunk-Roll History in the dropdown. At the bottom of the window that opens is the date that your chunk picker map was created.
 
 If you haven't already joined, consider joining the OneChunkClan ingame!
@@ -95,16 +104,19 @@ If you haven't already joined, consider joining the OneChunkClan ingame!
 <h2 id="lamps">
 10. I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?
 </h2>
+
 To set a skill that you have passively leveled (i.e. a skill that you have leveled via random event lamps), open the Activity Info window via the blue Activity Info button at the top-middle of your screen. On the skills tab, scroll to the skill in question and click the edit icon next to the skill. In the window that opens, enter the level you have lamped to in the top Passive Leveling input, then click Save Levels and Calculate Tasks via the button at the top of your Active Tasks. Doing this might present you with more Active Tasks, depending on what training methods you may now have unlocked and what tasks are now doable.
 
 <h2 id="details">
 11. Why is the website telling me to do this task?
 </h2>
+
 While it would be impossible to answer why a task is being shown for every specific task, a good place to start looking to understand is Task Details. Task Details can be viewed by clicking the sliders icon next to the chunk, then selecting Details in the menu that appears. This window will show how you have access to the items and objects and more needed for the task, and will hopefully illuminate how the task is doable within your chunks.
 
 <h2 id="quest-exceptions">
 12. How do I tell the website that I made an exception to complete a quest before going to my starting chunk (Priest in Peril, Children of the Sun, Druidic Ritual, etc.)?
 </h2>
+
 If you've made an exception to complete a quest outside your chunks, make sure you manually add the quest to your map so that the website can calculate your tasks accordingly. This can be done by clicking the "Manually Add To My Chunks" text below your Active Tasks, clicking the "Tasks" text, and then checking-off the task for completing the quest in question. After doing so, recalculate your Active Tasks and you're good to go! The website will now know that you've done this quest outside your chunks, and will give you tasks accordingly.
 
 <h2 id="unreachable-monsters">
