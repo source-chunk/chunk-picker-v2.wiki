@@ -120,6 +120,7 @@ Please also see the [FAQ](./FAQ) for even more common problems and their solutio
 3. Navigate your character to your starting chunk (if needed).
 4. Download [Runelite](https://runelite.net/) if you don't have it already.
 5. Install the Region Locker plugin and turn it on. Unlock your starting chunk by shift-clicking the chunk on the world map.
+6. Optionally install the Chunk Tasks plugin and turn it on. Adjust the configurations appropriately.
 6. Go to [https://source-chunk.github.io/chunk-picker-v2](https://source-chunk.github.io/chunk-picker-v2/) and create a new map.
 7. Go through the introduction window, then select your Chunk Rules (and customize them as needed).
 8. Unlock your starting chunk, and mark other chunks as rollable, both by left-clicking chunks on the map.
