@@ -26,6 +26,8 @@ Each skill in the game has a row in the skills table in this tab, and each row c
   * There is a gears icon button on the right side of this cell, and clicking it will give the option to manually enable/disable primary training for that skill. Enabling it will have the website assume there is a way to train the skill no matter what, and show any possible tasks for it after recalculating. (This button may exist in Column 3 instead if this column is disabled)
   * This column only appears on maps that have enabled the option to shows intermediate-level tasks in the Settings window.
 
+This tab may not appear if the map doesn't have skill tasks enabled in the Chunk Rules.
+
 ### Quests tab
 The quests tab displays all Quests and their completion status, as well as a total quest points earned count. Each quest will be colored based on its completion status: green = fully completed, yellow = partially completed, uncolored = not started. Each quest can also be clicked to open the Quest Steps window, which will show which steps of the specific quest you've completed.
 
