@@ -13,10 +13,21 @@ The current collection of tabs include:
 * [Shooting Stars tab](#shooting-stars-tab)
 
 ### Skills tab
+The skills tab displays a list of all highest skill tasks that are either completed or active currently. It also contains a variety of useful side features related to skills and skill tasks. It also includes a count of the number of total quest points earned so far within the unlocked chunks.
 
+Each skill in the game has a row in the skills table in this tab, and each row consists of multiple cells:
+* **(Column 1)** The icon of the skill, which can be hovered for the skill name.
+* **(Column 2)** The name of the task that is currently your highest task for that skill, either previously completed or currently active.
+  * There is an edit icon button on the left side of this cell, and clicking it will open the Passive Level/Highest Task window for that skill.
+  * There is an info icon button on the right side of this cell, and clicking it will open the Task Details window for that task.
+* **(Column 3)** A View Methods button which can be clicked to open the Training Methods window for that skill. If no training methods exist for that skill within the unlocked chunks, 'None' will be displayed instead.
+  * There is a gears icon button on the right side of this cell, and clicking it will give the option to manually enable/disable primary training for that skill. Enabling it will have the website assume there is a way to train the skill no matter what, and show any possible tasks for it after recalculating. (This button may exist in Column 4 instead if not disabled)
+* **(Column 4)** A Tasks button, with the count displayed of how many intermediate-level tasks have been completed for that skill versus how many exist for that skill. Clicking the button will open the Intermediate-Level Tasks window.
+  * There is a gears icon button on the right side of this cell, and clicking it will give the option to manually enable/disable primary training for that skill. Enabling it will have the website assume there is a way to train the skill no matter what, and show any possible tasks for it after recalculating. (This button may exist in Column 3 instead if this column is disabled)
+  * This column only appears on maps that have enabled the option to shows intermediate-level tasks in the Settings window.
 
 ### Quests tab
-The quests tab displays all Quests and their completion status. Each quest will be colored based on its completion status: green = fully completed, yellow = partially completed, uncolored = not started. Each quest can also be clicked to open the Quest Steps window, which will show which steps of the specific quest you've completed.
+The quests tab displays all Quests and their completion status, as well as a total quest points earned count. Each quest will be colored based on its completion status: green = fully completed, yellow = partially completed, uncolored = not started. Each quest can also be clicked to open the Quest Steps window, which will show which steps of the specific quest you've completed.
 
 If a quest is completed, and rewards choosable xp as a reward, a small "xp" button will appear at the top-right corner of the quest button. Clicking the "xp" button will open the XP Reward window, which allows you to assign/reassign the xp reward from completing the quest. The button will be yellow if the xp is currently unassigned, and white if it has already been assigned.
 
