@@ -5,9 +5,9 @@ There is also a [quickguide](#quickguide) at the bottom of this page.
 ## Contents
 
 1. [In-Game Account](#in-game-account)
-2. [Region Locker Plugin](#region-locker-plugin)
-3. [Chunk Tasks Plugin](#chunk-tasks-plugin)
-4. [Chunk Picker V2 Map](#chunk-picker-v2-map)
+2. [Chunk Picker V2 Map](#chunk-picker-v2-map)
+3. [Region Locker Plugin](#region-locker-plugin)
+4. [Chunk Tasks Plugin](#chunk-tasks-plugin)
 5. [Quickguide](#quickguide)
 
 ## In-Game Account
@@ -25,6 +25,25 @@ Setting up your Oldschool Runescape account is very straightforward, and it will
    * If you're not sure what chunk to start in, don't worry! Picking a starting chunk will be covered at a later step on this page.
 
 Your account should now be in your starting chunk and fully set up to start Chunking!
+
+## Chunk Picker V2 Map
+The Chunk Picker V2 site is a website with many, many features, only some of which will be covered briefly in this guide. To learn more about the other features in-depth, visit the [Features](./Features) pages on this wiki, or visit the [FAQ](./FAQ) section of the wiki for common problems.
+
+### Map Creation
+Start by heading to [https://source-chunk.github.io/chunk-picker-v2](https://source-chunk.github.io/chunk-picker-v2/) and clicking the "New Map" button. Create a password for your map that fits the criteria. **Do not lose this password**, as you will be unable to login to your map and you'll need to make a new map if you do. Once you've entered your password, click the "Create Map" button and click the link to go to your new map. **Make sure you don't lose this link** (it's recommended to bookmark this page).
+
+### Map Configuration
+When you first login to your map using your password, a window will pop up asking you to set-up a few settings on your map. Go through each of the settings and pick the option that you want, and remember that you can always change these settings later on. On the second page, follow the instructions on entering your starting chunk ID. If you haven't decided on a starting chunk yet, enter 0000 as instructed.
+
+After finishing with the set-up window, navigate to the right side of your map and click the "Chunk Rules" text to open the Rules window. This is where you will define what rules you want your account to follow, and will determine what tasks you must complete in each chunk. It is recommended that you select one of the rule presets (Vanilla/Xtreme/Supreme), and then click the "Show Detailed Rules" button just below and customize the ruleset with whatever rules you'd like. If you're not sure what preset to pick, it's recommended to pick Vanilla Chunker, and go from there.
+
+After selecting your rules, close the Rules window and unlock your starting chunk. This can be done be left-clicking your starting chunk twice, and should result in a red border around it. From here, click the "Calculate Tasks" button at the top of the Active Chunk Tasks panel on the right side. Depending on your starting chunk, you may be asked to select which sections of the chunk you have access to. If you are asked, select in green all sections you have access to, and leave any sections you don't have access to blank (neither green nor red). After saving your selection, your chunk's tasks should now be shown in the sidepanel.
+
+If you haven't decided on a starting chunk yet, now is the time to do so. Browse the map and look for a chunk that you think would be an interesting start based on the contents, the location, the tasks, or something else. Keep in mind if your starting chunk will have a bank or not, and if you care about that. Remember that you can left-click twice to unlock a chunk and calculate the tasks to see what tasks you might have if you started in that chunk, and then left-click the chunk again to re-lock it and try other ones as needed. If you can't decide, you can always click the "Random Start?" button at the top-left of your screen to have the website pick a random one for you.
+
+If any tasks seem incorrect to you, make sure your Rules are set-up the way you'd like them to be. Your Rules can usually be customized in a way to make your tasks how you want them to be. If you've done so, and you believe the tasks are factually incorrect or just wrong, you can submit a [Bug Report](https://docs.google.com/forms/d/e/1FAIpQLSdmSyeMPMjuDxPrDKQHbCjJe0bXQOUwPYvyTeY_mrF-UrtmCQ/viewform?usp=sf_link) and let me know what you think is broken so I can fix it.
+
+After checking off all your Active Tasks, it'll be time to roll a new chunk! You can mark other chunks as rollable by left-clicking each chunk; this will result in them turning green and being given a big number in the middle. After marking all the chunks you want as rollable, click the Pick Chunk button at the top-left of the map (or the Roll 2 button if you chose that setting) and do it all again with your new chunk added to your area!
 
 ## Region Locker Plugin
 The Region Locker plugin for Runelite is an essential element of playing a Chunk account. Currently, the plugin is only available through Runelite, so any of the official clients, any other 3rd-party clients, and the mobile client are all unsupported right now.
@@ -81,25 +100,6 @@ The Chunk Tasks plugin configurations are fairly simple, and the main settings y
 After setting up the plugin, open the plugin's side panel via the Curved Bone icon just below the Configurations wrench icon. Once in the panel, clicking the green refresh icon will fetch your chunk tasks from your Chunk Picker V2 map. If these tasks are not up-to-date, you'll need to log in to your Chunk Picker V2 map and recalculate your Active Tasks, then refresh the tasks in the plugin again.
 
 The tasks in the plugin should be auto-detected when they complete for the most part, and can also be manually checked-off if they don't. Any tasks that are completed in the plugin do not transfer to your real Chunk Picker map, and will need to be manually checked-off on the website as well.
-
-## Chunk Picker V2 Map
-The Chunk Picker V2 site is a website with many, many features, only some of which will be covered briefly in this guide. To learn more about the other features in-depth, visit the [Features](./Features) pages on this wiki, or visit the [FAQ](./FAQ) section of the wiki for common problems.
-
-### Map Creation
-Start by heading to [https://source-chunk.github.io/chunk-picker-v2](https://source-chunk.github.io/chunk-picker-v2/) and clicking the "New Map" button. Create a password for your map that fits the criteria. **Do not lose this password**, as you will be unable to login to your map and you'll need to make a new map if you do. Once you've entered your password, click the "Create Map" button and click the link to go to your new map. **Make sure you don't lose this link** (it's recommended to bookmark this page).
-
-### Map Configuration
-When you first login to your map using your password, a window will pop up asking you to set-up a few settings on your map. Go through each of the settings and pick the option that you want, and remember that you can always change these settings later on. On the second page, follow the instructions on entering your starting chunk ID. If you haven't decided on a starting chunk yet, enter 0000 as instructed.
-
-After finishing with the set-up window, navigate to the right side of your map and click the "Chunk Rules" text to open the Rules window. This is where you will define what rules you want your account to follow, and will determine what tasks you must complete in each chunk. It is recommended that you select one of the rule presets (Vanilla/Xtreme/Supreme), and then click the "Show Detailed Rules" button just below and customize the ruleset with whatever rules you'd like. If you're not sure what preset to pick, it's recommended to pick Vanilla Chunker, and go from there.
-
-After selecting your rules, close the Rules window and unlock your starting chunk. This can be done be left-clicking your starting chunk twice, and should result in a red border around it. From here, click the "Calculate Tasks" button at the top of the Active Chunk Tasks panel on the right side. Depending on your starting chunk, you may be asked to select which sections of the chunk you have access to. If you are asked, select in green all sections you have access to, and leave any sections you don't have access to blank (neither green nor red). After saving your selection, your chunk's tasks should now be shown in the sidepanel.
-
-If you haven't decided on a starting chunk yet, now is the time to do so. Browse the map and look for a chunk that you think would be an interesting start based on the contents, the location, the tasks, or something else. Keep in mind if your starting chunk will have a bank or not, and if you care about that. Remember that you can left-click twice to unlock a chunk and calculate the tasks to see what tasks you might have if you started in that chunk, and then left-click the chunk again to re-lock it and try other ones as needed. If you can't decide, you can always click the "Random Start?" button at the top-left of your screen to have the website pick a random one for you.
-
-If any tasks seem incorrect to you, make sure your Rules are set-up the way you'd like them to be. Your Rules can usually be customized in a way to make your tasks how you want them to be. If you've done so, and you believe the tasks are factually incorrect or just wrong, you can submit a [Bug Report](https://docs.google.com/forms/d/e/1FAIpQLSdmSyeMPMjuDxPrDKQHbCjJe0bXQOUwPYvyTeY_mrF-UrtmCQ/viewform?usp=sf_link) and let me know what you think is broken so I can fix it.
-
-After checking off all your Active Tasks, it'll be time to roll a new chunk! You can mark other chunks as rollable by left-clicking each chunk; this will result in them turning green and being given a big number in the middle. After marking all the chunks you want as rollable, click the Pick Chunk button at the top-left of the map (or the Roll 2 button if you chose that setting) and do it all again with your new chunk added to your area!
 
 ### Tips & Tricks
 While I won't list out every feature of the website here, I will provide a couple of the most useful ones below:
