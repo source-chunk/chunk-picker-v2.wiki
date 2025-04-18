@@ -2,6 +2,13 @@
 
 The OneChunkClan is the in-game clan chat that a lot of chunkers hang out in. To join the chat as a guest, go to the Guest Clan tab in-game and type 'OneChunkClan' to join. To join the chat as a full member, ask a mod in the chat to join once your Chunk Picker map is 14 days old. Depending on the currently available space in the clan, you may have to wait until some inactive members are cleared out to join.
 
+## Contents
+
+1. [Clan Rules & Guidelines](#clan-rules--guidelines)
+2. [Clan Ranks](#clan-ranks)
+3. [Clan Inactivity Kick](#clan-inactivity-kick)
+4. [Clan Highscores/WiseOldMan](#clan-highscoreswiseoldman)
+
 ### Clan Rules & Guidelines
 * No bigotry or hatred of any kind (racism, sexism, homophobia, transphobia, etc.). This includes both direct hate as well as dogwhistles and slurs.
 * Playful chatting or teasing, and well-meaning discussions are both allowed. However, conversations that get too suggestive/sexual in nature, or discussions that turn into arguments are not allowed.
