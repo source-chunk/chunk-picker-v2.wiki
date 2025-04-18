@@ -12,6 +12,7 @@ The OneChunkClan is the in-game clan chat that a lot of chunkers hang out in. To
 <h2 id="rules">
 Clan Rules & Guidelines
 </h2>
+
 * No bigotry or hatred of any kind (racism, sexism, homophobia, transphobia, etc.). This includes both direct hate as well as dogwhistles and slurs.
 * Playful chatting or teasing, and well-meaning discussions are both allowed. However, conversations that get too suggestive/sexual in nature, or discussions that turn into arguments are not allowed.
 * Keep political discussion to a minimum.
@@ -25,6 +26,7 @@ If another clan member asks you to stop a line of discussion because it makes th
 <h2 id="ranks">
 Clan Ranks
 </h2>
+
 The ranks in the clan are purely cosmetic, and don't provide any additional power or abilities (besides the moderator ranks). The cosmetic ranks are based on how long someone has been in the clan since joining (this progress is wiped if you ever leave and then later rejoin the clan).
 
 <p align="center">
@@ -55,6 +57,7 @@ A list of all clan members and their respective mapcodes (as well as a bunch of 
 <h2 id="inactivity">
 Clan Inactivity Kick
 </h2>
+
 Recently, the clan has been very short on available space for new members, usually hovering around or at 500/500 members. To make room for new people to join, every 2 weeks the clan kicks up to 25 inactive members from the clan. If there are more than 25 inactive clan members eligible to be kicked on any given kick event, only the most inactive 25 are kicked.
 
 Inactivity is determined through a combination of the WiseOldMan xp tracker website and the in-game clan interface Last Seen data point. If a clanmate has gained 0 xp for a number of days, and isn't shown in the Last Seen clan interface more recently, then they are eligible to be kicked at the next inactivity kick event. This time period of consecutive number of days without gaining xp is based on clan rank, and can be seen in the table below:
@@ -82,4 +85,5 @@ If you do get inactivity kicked at any time, you are more than welcome to rejoin
 <h2 id="wiseoldman">
 Clan Highscores/WiseOldMan
 </h2>
+
 The clan keeps track of progress and highscores through the use of our [WiseOldMan Group page](https://wiseoldman.net/groups/5841). Here we track the progress of every clan member, which is updated on approximately once a day. If you'd like your stats to updated much more accurately, turn on the Xp Updater default Runelite plugin and configure it for Wise Old Man.
