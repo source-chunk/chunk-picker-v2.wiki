@@ -1,13 +1,14 @@
 ## The OneChunkClan In-Game Clan Chat
 
-The OneChunkClan is the in-game clan chat that a lot of chunkers hang out in. To join the chat as a guest, go to the Guest Clan tab in-game and type 'OneChunkClan' to join. To join the chat as a full member, ask a mod in the chat to join once your Chunk Picker map is 14 days old. Depending on the currently available space in the clan, you may have to wait until some inactive members are cleared out to join.
+The OneChunkClan is the in-game clan chat that a lot of chunkers hang out in. To join the chat as a guest, go to the Guest Clan tab in-game and type 'OneChunkClan' to join. To join the chat as a full member, ask a mod in the chat to join once your Chunk Picker map is 14 days old.
 
 ## Contents
 
 1. [Clan Rules & Guidelines](#rules)
-2. [Clan Ranks](#ranks)
-3. [Clan Inactivity Kick](#inactivity)
-4. [Clan Highscores/WiseOldMan](#wiseoldman)
+2. [Joining the Clan](#joining)
+3. [Clan Ranks](#ranks)
+4. [Clan Inactivity Kick](#inactivity)
+5. [Clan Highscores/WiseOldMan](#wiseoldman)
 
 <h2 id="rules">
 Clan Rules & Guidelines
@@ -22,6 +23,21 @@ Clan Rules & Guidelines
 If another clan member asks you to stop a line of discussion because it makes them uncomfortable, please respect their wishes and stop. If you continue to repeatedly make other clanmates uncomfortable, or break any of the above stated rules, your account will be kicked from clan, which will be made permanent depending on the action.
 
 **If someone in the clan chat is breaking any of the clan rules or making you or another clanmate uncomfortable, please message any of the mods in-game, or `whitecatblack` (Source Chunk) on Discord.**
+
+<h2 id="joining">
+Joining the Clan
+</h2>
+
+To join the clan as a permanent member, firstly be sure that you've read and understood the clan rules (listed above on this page). Once you've read the rules, if you are a chunk account or chunk-based account, and your Chunk Picker V2 map is 14 days old ([how do I check my map age?](https://github.com/source-chunk/chunk-picker-v2/wiki/FAQ#map-age)), ask a mod in the clan chat if you can join.
+
+As of April 21st, 2025, there is a new system for joining the clan, since there's consistently more people wanting to join than available spots. This new system is called the Joining Pools.
+
+### What are the Joining Pools?
+The Joining Pools are our way of creating a queue-like system so that those that try to join the clan have a better chance of joining the longer they've been trying to. It works by using two pools of players: the Waiting Pool (players newly trying to join) and the Priority Pool (players who have been trying to join for multiple weeks).
+
+If you're a new player wanting to join the clan, and you meet the requirements to join (14 day old chunk picker map), ask a mod in the chat to join and they'll place you in the Waiting Pool, where you can wait for your turn to join the clan. Every two weeks, everyone in the Waiting Pool is upgraded to the Priority Pool. If you're in the Priority Pool, you can ask a mod to join the clan at any time, as long as there is a free slot open.
+
+To check the current Priority Pool and Waiting Pool lists, or to see when the next Inactivity Kick or Upgrade Day is, check out the [Joining Pools Dashboard](https://source-chunk.github.io/chunk-picker-v2/?joining-pools).
 
 <h2 id="ranks">
 Clan Ranks
