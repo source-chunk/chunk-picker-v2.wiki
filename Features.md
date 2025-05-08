@@ -10,5 +10,6 @@ This page serves as a hub to view specific features of the Chunk Picker. Select 
 6. [Current BIS](./Current-BIS)
 7. [Add Additional Equipment](./Add-Additional-Equipment)
 8. [Activity Info](./Activity-Info)
+9. [Active Tasks](./Active-Tasks)
 
 _More features documentation coming soon!_
