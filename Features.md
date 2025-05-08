@@ -11,5 +11,6 @@ This page serves as a hub to view specific features of the Chunk Picker. Select 
 7. [Add Additional Equipment](./Add-Additional-Equipment)
 8. [Activity Info](./Activity-Info)
 9. [Active Tasks](./Active-Tasks)
+10. [Recently Unlocked Chunks](./Recently-Unlocked)
 
 _More features documentation coming soon!_
