@@ -11,3 +11,4 @@
   * [Add Additional Equipment](./Add-Additional-Equipment)
   * [Activity Info](./Activity-Info)
   * [Active Tasks](./Active-Tasks)
+  * [Recently Unlocked Chunks](./Recently Unlocked)
