@@ -19,3 +19,28 @@ Each task also has a sliders icon button to the right of it, which can be clicke
 * Backlog Options - Opens the Backlog Options window, which allows leaving a note attached to a backlogged task, or backlogging a specific component of the task instead of the task itself.
 * Alternatives - Opens the Alternative Tasks window, which shows equivalent tasks that can be done in substitution of the chosen task instead. This option won't show if there are no alternative options for a given task. If a task does have alternative options, this option will show in the dropdown with a star next to it, as well as a star being displayed on the slider icon itself.
 * Details - Opens the Task Details window, which shows details about the task and where access to any items/monsters/npcs needed for the task can be found within unlocked chunks. The Task Details window can also be opened by clicking the body of the task directly.
+
+### Accessible Areas
+The Accessible Areas tab is the second tab in the panel, and provides buttons to access the Accessible Areas window and the Chunk Sections window. These two windows allow for modifying access to parts of unlocked chunks on the chunk map, with Areas being access to non-overworld parts of the map, and Sections being sub-parts of overworld chunks.
+
+Fun fact: Accessible Areas used to not be handled automatically, and required the player to manually check-off any areas they had access to!
+
+### Backlog
+The Backlog tab is the third tab in the panel, and shows a list of backlogged tasks and sources. Tasks that are backlogged from the Active Chunk Tasks tab via the sliders icon button option are shown here, and also have a sliders icon button next to them in this tab, too. Clicking the button will present options for that task:
+* Un-backlog - Moves the task to the Active Chunk Tasks tab, making it no longer an backlogged task. Used when a previously backlogged task is now completable, or no longer needs to be on the backlog for other reasons.
+* Backlog Options - Opens the Backlog Options window, which allows editing or viewing a note attached to the backlogged task.
+* Details - Opens the Task Details window, which shows details about the task and where access to any items/monsters/npcs needed for the task can be found within unlocked chunks.
+
+Also present in the Backlog tab is the Backlog Sources button, located at the top of the tab (only when the map is not locked). Clicking the button will open the Backlog Sources window, which allows specific components of tasks to be backlogged, rather than individual tasks themselves. Any source backlogged in this way will appear in the Backlog tab as well, and can be removed from the list via the Backlog Sources window as well.
+
+### Completed Tasks
+The Completed Tasks tab is the fourth tab in the panel, and shows a list of completed tasks. Tasks that are checked-off in the Active Chunk Tasks tab will be moved to the Completed Tasks tab when a new chunk is rolled, or when manually moved via the Manually Complete Tasks rule.
+
+Next to each task in this tab is an Undo Arrow icon button, which will un-complete the corresponding task when clicked. This will remove the task from the completed tasks list, and will re-show it in the Active Chunk Tasks list again, if applicable. This button is useful for tasks that you may have accidentally completed previously, and want to not have completed anymore.
+
+### Bottom-Panel Buttons
+At the bottom of the panel are a number of buttons that can be clicked:
+* Chunk Rules - This button opens the Chunk Rules window, which allows the specific rules for your map to be selected. These rules will define which tasks you are shown as Active Chunk Tasks, and when they are shown, allowing complete customization of your tasks to match your account and play-style.
+* Manually Add To My Chunks - This button opens the Manually Add X window, which allows the player to chose what they wish to manually add to their map: Tasks, items/monsters/npcs/objects/shops, or custom user-inputted tasks. This is a useful tool to customize the tasks shown in your task list, to correctly reflect how you play your account as needed.
+* Manually Complete Tasks - This button only appears if the Manually Complete Tasks rule is enabled in Chunk Rules, and will move all checked-off tasks in the Active Chunk Tasks tab to the Completed Tasks tab. This is useful for maps that do not roll chunks via the 'Pick Chunk' or 'Roll 2' buttons, and instead unlock chunks manually, as otherwise no tasks will ever be moved to the Completed Tasks tab.
+* Check-off All Active Tasks - This button only appears in Sandbox Mode, and will check-off all tasks currently present in the Active Chunk Tasks tab. This is useful if you want to roll multiple chunks in Sandbox Mode, and want only new tasks to be shown.
