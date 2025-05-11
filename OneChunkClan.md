@@ -102,4 +102,4 @@ If you do get inactivity kicked at any time, you are more than welcome to rejoin
 Clan Highscores/WiseOldMan
 </h2>
 
-The clan keeps track of progress and highscores through the use of our [WiseOldMan Group page](https://wiseoldman.net/groups/5841). Here we track the progress of every clan member, which is updated on approximately once a day. If you'd like your stats to updated much more accurately, turn on the Xp Updater default Runelite plugin and configure it for Wise Old Man.
+The clan keeps track of progress and highscores through the use of our [WiseOldMan Group page](https://wiseoldman.net/groups/5841). Here we track the progress of every clan member, which is updated approximately once a day. If you'd like your stats to updated much more accurately, turn on the Xp Updater default Runelite plugin and configure it for Wise Old Man.
