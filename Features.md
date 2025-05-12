@@ -2,15 +2,16 @@ This page serves as a hub to view specific features of the Chunk Picker. Select 
 
 ## Features:
 
-1. [Map Overlays](./Map-Overlays)
-2. [Unlocked/Selected Chunks Count](./Chunks-Count)
-3. [Chunk Info](./Chunk-Info)
-4. [Chunk Rolling Buttons](./Chunk-Rolling-Buttons)
-5. [Quest Info](./Quest-Info)
-6. [Current BIS](./Current-BIS)
-7. [Add Additional Equipment](./Add-Additional-Equipment)
-8. [Activity Info](./Activity-Info)
-9. [Active Tasks](./Active-Tasks)
-10. [Recently Unlocked Chunks](./Recently-Unlocked)
+* [Map Overlays](./Map-Overlays)
+* [Unlocked/Selected Chunks Count](./Chunks-Count)
+* [Chunk Info](./Chunk-Info)
+* [Chunk Rolling Buttons](./Chunk-Rolling-Buttons)
+* [Quest Info](./Quest-Info)
+* [Current BIS](./Current-BIS)
+* [Add Additional Equipment](./Add-Additional-Equipment)
+* [Activity Info](./Activity-Info)
+* [Active Tasks](./Active-Tasks)
+* [Recently Unlocked Chunks](./Recently-Unlocked)
+* [Lock/Unlock Map](./Lock-Unlock)
 
 _More features documentation coming soon!_
