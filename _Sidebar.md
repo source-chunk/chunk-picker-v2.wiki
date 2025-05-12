@@ -12,3 +12,4 @@
   * [Activity Info](./Activity-Info)
   * [Active Tasks](./Active-Tasks)
   * [Recently Unlocked Chunks](./Recently-Unlocked)
+  * [Lock/Unlock Map](./Lock-Unlock)
