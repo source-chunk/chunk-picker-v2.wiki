@@ -1,0 +1,4 @@
+## Lock/Unlock Map
+The padlock at the center-bottom of the screen shows if the map is currently locked or unlocked, with a closed padlock indicating a locked map, and an open padlock indicating an unlocked map. Maps that are locked cannot be permanently modified in any way until they are logged-in to via the map password, and allow you to share your map with others without risk of anyone else being able to mess up your map.
+
+If the padlock is locked, you can also click the padlock to open a password input box, that allows you to unlock your map if you had already dismissed the landing login window.
