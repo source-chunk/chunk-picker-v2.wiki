@@ -15,3 +15,4 @@
   * [Lock/Unlock Map](./Lock-Unlock)
   * [Passive Level/Highest Task](./Passive-Level)
   * [Training Methods](./Training-Methods)
+  * [Intermediate-Level Tasks](./Intermediate‐Level-Tasks)
