@@ -15,5 +15,6 @@ This page serves as a hub to view specific features of the Chunk Picker. Select 
 * [Lock/Unlock Map](./Lock-Unlock)
 * [Passive Level/Highest Task](./Passive-Level)
 * [Training Methods](./Training-Methods)
+* [Intermediate-Level Tasks](./Intermediate‐Level-Tasks)
 
 _More features documentation coming soon!_
