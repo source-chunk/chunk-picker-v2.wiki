@@ -18,7 +18,7 @@ The skills tab displays a list of all highest skill tasks that are either comple
 Each skill in the game has a row in the skills table in this tab, and each row consists of multiple cells:
 * **(Column 1)** The icon of the skill, which can be hovered for the skill name.
 * **(Column 2)** The name of the task that is currently your highest task for that skill, either previously completed or currently active.
-  * There is an edit icon button on the left side of this cell, and clicking it will open the Passive Level/Highest Task window for that skill.
+  * There is an edit icon button on the left side of this cell, and clicking it will open the [Passive Level/Highest Task](./Passive-Level) window for that skill.
   * There is an info icon button on the right side of this cell, and clicking it will open the Task Details window for that task.
 * **(Column 3)** A View Methods button which can be clicked to open the Training Methods window for that skill. If no training methods exist for that skill within the unlocked chunks, 'None' will be displayed instead.
   * There is a gears icon button on the right side of this cell, and clicking it will give the option to manually enable/disable primary training for that skill. Enabling it will have the website assume there is a way to train the skill no matter what, and show any possible tasks for it after recalculating. (This button may exist in Column 4 instead if not disabled)
