@@ -5,6 +5,6 @@ The top part of the window is for setting the Passive Level of the skill in ques
 
 One special feature of this input is that a skill can be disabled from your map completely by setting your Passive Level for it to level 0. Neat!
 
-_One note: Passive Levels are not needed for skills that you can already train normally within your chunks, so there isn't any use to keeping your levels up-to-date with your current stats for every skill. Its only real use is for skills trained non-conventionally._
+_A note: Passive Levels are not needed for skills that you can already train normally within your chunks, so there isn't any use to keeping your levels up-to-date with your current stats for every skill. Its only real use is for skills trained non-conventionally._
 
 The bottom part of the window is for setting the Highest Task required for the skill in question. This is also known as the 'Meme Grind Limiter', and is used for preventing tasks of a higher level from showing up in your Active Tasks. This is useful if you find yourself face-to-face with a grind that you deem too difficult, and can be an alternative to using the backlog feature. Setting this input to level 99 will allow skill tasks of any level to show for the skill in question, effectively disabling this feature for that skill.
