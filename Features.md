@@ -14,5 +14,6 @@ This page serves as a hub to view specific features of the Chunk Picker. Select 
 * [Recently Unlocked Chunks](./Recently-Unlocked)
 * [Lock/Unlock Map](./Lock-Unlock)
 * [Passive Level/Highest Task](./Passive-Level)
+* [Training Methods](./Training-Methods)
 
 _More features documentation coming soon!_
