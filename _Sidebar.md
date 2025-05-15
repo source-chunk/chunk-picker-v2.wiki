@@ -18,3 +18,4 @@
   * [Intermediate-Level Tasks](./Intermediate‐Level-Tasks)
   * [Quest Steps](./Quest-Steps)
   * [Diary Steps](./Diary-Steps)
+  * [XP Reward](./XP-Reward)
