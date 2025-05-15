@@ -31,7 +31,7 @@ This tab may not appear if the map doesn't have skill tasks enabled in the Chunk
 ### Quests tab
 The quests tab displays all Quests and their completion status, as well as a total quest points earned count. Each quest will be colored based on its completion status: green = fully completed, yellow = partially completed, uncolored = not started. Each quest can also be clicked to open the Quest Steps window, which will show which steps of the specific quest you've completed.
 
-If a quest is completed, and rewards choosable xp as a reward, a small "xp" button will appear at the top-right corner of the quest button. Clicking the "xp" button will open the XP Reward window, which allows you to assign/reassign the xp reward from completing the quest. The button will be yellow if the xp is currently unassigned, and white if it has already been assigned.
+If a quest is completed, and rewards choosable xp as a reward, a small "xp" button will appear at the top-right corner of the quest button. Clicking the "xp" button will open the [XP Reward](./XP-Reward) window, which allows you to assign/reassign the xp reward from completing the quest. The button will be yellow if the xp is currently unassigned, and white if it has already been assigned.
 
 There is also a target icon next to every quest in this tab. When the icon is clicked, the [Quest Info](./Quest-Info) panel for that quest is opened.
 
@@ -40,7 +40,7 @@ The diaries tab displays all Achievement Diaries and their completion status. Ea
 
 Each tier of each diary will be colored based on its completion status: green = fully completed, yellow = partially completed, uncolored = not started. Each tier can also be clicked to open the Diary Steps window, which will show which specific steps of the specific diary tier you've completed.
 
-If a diary tier is completed, a small "xp" button will appear at the top-right corner of the diary tier button. Clicking the "xp" button will open the XP Reward window, which allows you to assign/reassign the xp reward from claiming the diary tier. The button will be yellow if the xp is currently unassigned, and white if it has already been assigned.
+If a diary tier is completed, a small "xp" button will appear at the top-right corner of the diary tier button. Clicking the "xp" button will open the [XP Reward](./XP-Reward) window, which allows you to assign/reassign the xp reward from claiming the diary tier. The button will be yellow if the xp is currently unassigned, and white if it has already been assigned.
 
 ### Slayer tab
 The slayer tab is a dual-purpose tab related to the Slayer skill. The first purpose is to Slayer Lock yourself, if you receive a task from a slayer master that you're unable to do within your unlocked chunks. The second one is a calculator that calculates which slayer tasks you're able to do from each slayer master given your currently unlocked chunks.
