@@ -1,0 +1,4 @@
+## XP Reward
+The XP Reward window is a window where an xp reward can be assigned after completing a task, typically a quest or diary tier. The window is automatically opened when checking-off a task in the [Active Tasks](./Active-Tasks) panel that has an assignable xp reward associated with it. The window can also be opened manually in the [Activity Info Quests Tab](./Activity-Info#quests-tab) or [Activity Info Diary Tab](./Activity-Info#diary-tab) via small 'xp' buttons at the top-right of a completed cell in the tab. These 'xp' buttons only appear on quests/diary tiers that are completed and have an assignable xp reward.
+
+The window itself is a simple list of all possible skills that the assignable xp reward can be allotted to, and also includes a 'no choice' option to not assign xp to any of them.
