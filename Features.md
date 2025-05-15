@@ -18,5 +18,6 @@ This page serves as a hub to view specific features of the Chunk Picker. Select 
 * [Intermediate-Level Tasks](./Intermediate‐Level-Tasks)
 * [Quest Steps](./Quest-Steps)
 * [Diary Steps](./Diary-Steps)
+* [XP Reward](./XP-Reward)
 
 _More features documentation coming soon!_
