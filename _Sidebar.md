@@ -16,3 +16,5 @@
   * [Passive Level/Highest Task](./Passive-Level)
   * [Training Methods](./Training-Methods)
   * [Intermediate-Level Tasks](./Intermediate‐Level-Tasks)
+  * [Quest Steps](./Quest-Steps)
+  * [Diary Steps](./Diary-Steps)
