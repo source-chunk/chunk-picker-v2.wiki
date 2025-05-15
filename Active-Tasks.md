@@ -12,7 +12,7 @@ In the body of the tab, all active chunk tasks are listed, each falling under on
 * Other Tasks - All other tasks that don't fit into other categories are listed here. All of these tasks are from optional chunk rules being turned on, like Collection Log tasks, Kill X tasks, All Drops tasks, and more.
 Each task header can also be clicked to collapse the header and hide all tasks within it temporarily.
 
-Each task has a respective checkbox that can be clicked to mark the task as "done". On Quest and Diary tasks that give xp rewards, the Xp Reward window will also pop up when the task is checked-off.
+Each task has a respective checkbox that can be clicked to mark the task as "done". On Quest and Diary tasks that give xp rewards, the XP Reward window will also pop up when the task is checked-off.
 
 Each task also has a sliders icon button to the right of it, which can be clicked to open a dropdown with options for that task:
 * Backlog - Moves the task to the Backlog tab, making it no longer an active task. Used when you don't want to do a task for whatever reason, or if a task is being shown incorrectly (please submit a Bug Report if you believe this should be fixed, too!)
