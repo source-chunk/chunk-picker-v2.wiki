@@ -28,14 +28,14 @@ If another clan member asks you to stop a line of discussion because it makes th
 Joining the Clan
 </h2>
 
-To join the clan as a permanent member, firstly be sure that you've read and understood the clan rules (listed above on this page). Once you've read the rules, if you are a chunk account or chunk-based account, and your Chunk Picker V2 map is 14 days old ([how do I check my map age?](https://github.com/source-chunk/chunk-picker-v2/wiki/FAQ#map-age)), ask a mod in the clan chat if you can join.
+To join the clan as a permanent member, firstly be sure that you've read and understood the clan rules (listed above on this page). Once you've read the rules, if you are a chunk account or chunk-based account, and your Chunk Picker V2 map is 14 days old ([how do I check my map age?](https://github.com/source-chunk/chunk-picker-v2/wiki/FAQ#map-age)), ask a mod in the clan chat in-game if you can join.
 
 As of April 20th, 2025, there is a new system for joining the clan, since there's consistently more people wanting to join than available spots. This new system is called the Joining Pools.
 
 ### What are the Joining Pools?
 The Joining Pools are our way of creating a queue-like system so that those that try to join the clan have a better chance of joining the longer they've been trying to. It works by using two pools of players: the Waiting Pool (players newly trying to join) and the Priority Pool (players who have been trying to join for multiple weeks).
 
-If you're a new player wanting to join the clan, and you meet the requirements to join (14 day old chunk picker map), ask a mod in the chat to join and they'll place you in the Waiting Pool, where you can wait for your turn to join the clan. Every two weeks, everyone in the Waiting Pool is upgraded to the Priority Pool. If you're in the Priority Pool, you can ask a mod to join the clan at any time, as long as there is a free slot open.
+If you're a new player wanting to join the clan, and you meet the requirements to join (14 day old chunk picker map), ask a mod in the clan chat in-game to join and they'll place you in the Waiting Pool, where you can wait for your turn to join the clan. Every two weeks, everyone in the Waiting Pool is upgraded to the Priority Pool. If you're in the Priority Pool, you can ask a mod to join the clan at any time, as long as there is a free slot open.
 
 To check the current Priority Pool and Waiting Pool lists, or to see when the next Inactivity Kick or Upgrade Day is, check out the [Joining Pools Dashboard](https://source-chunk.github.io/chunk-picker-v2/?joining-pools).
 
