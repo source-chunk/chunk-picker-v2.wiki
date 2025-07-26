@@ -39,7 +39,7 @@ If you're a new player wanting to join the clan, and you meet the requirements t
 
 To check the current Priority Pool and Waiting Pool lists, or to see when the next Inactivity Kick or Upgrade Day is, check out the [Joining Pools Dashboard](https://source-chunk.github.io/chunk-picker-v2/?joining-pools).
 
-**The Inactivity Kick and Upgrade event are done whenever the mods have time to do so and at their own discretion. DO NOT ask why you haven't been upgraded yet on an Upgrade Day, the mods will get to it when they have time to.**
+**The Inactivity Kick and Upgrade event are done whenever the mods have time to do so and at their own discretion. DO NOT ask why you haven't been upgraded to Priority Pool yet on an Upgrade Day, the mods will get to it when they have time to.**
 
 _Note: If you join the pools and haven't joined the clan within 60 days, your name may be removed from the pool as needed._
 
