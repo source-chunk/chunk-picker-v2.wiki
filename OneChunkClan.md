@@ -100,7 +100,7 @@ Inactivity is determined through a combination of the WiseOldMan xp tracker webs
 
 These inactive lengths are subject to change if the moderator team deems it necessary. However, if any xp is gained every 30 days at minimum, you are almost certainly safe from becoming inactive.
 
-If you do get inactivity kicked at any time, you are more than welcome to rejoin the clan whenever you're actively playing again, with the only downside being that your clan rank will be reset.
+If you do get inactivity kicked at any time, you are more than welcome to rejoin the clan whenever you're actively playing again, with the only downside being that your clan rank will be reset. Note that you will need to go through the normal Joining Pools process again when rejoining at this current time.
 
 <h2 id="wiseoldman">
 Clan Highscores/WiseOldMan
