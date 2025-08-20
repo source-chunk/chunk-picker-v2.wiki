@@ -67,7 +67,7 @@ All of the gem ranks in the clan are standard chunk accounts, with a variety of 
 The current moderators of the clanchat are:
 * `Source Chunk` (Owner)
 * `blast f0rce` (Deputy Owner)
-* `ch1pchunk`/`punishedCh1p` (Moderator)
+* `ch1pchunk`/`Ch1pchunk II` (Moderator)
 * `ChunkiCinni` (Moderator)
 * `HUGE Chunks` (Moderator)
 * `kywenChunk` (Moderator, inactive)
