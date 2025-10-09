@@ -9,15 +9,16 @@ This page will attempt to answer some common questions and problems that people 
 3. [When rolling my next chunk, what counts as a rollable chunk? Do boats count as a valid way to roll a chunk?](#rollable-chunks)
 4. [The website is telling me to do a bunch of tasks related to Slayer, but my current Slayer task is one that I can't do. How do I tell the website that I can't train Slayer currently?](#slayer-locking)
 5. [What is the difference between Vanilla, Xtreme, and Supremes Rules?](#rulesets)
-6. [The website is telling me to do a task for a certain skill, but I don't know how I can train that skill within my chunks. How do I check how I am able to train that skill?](#training-methods)
-7. [I saw someone else's map that had cool icons of a skull or a star on different chunks, how do I add these to my map?](#stickers)
-8. [How do I backlog a task that I can't/don't want to do?](#backlog)
-9. [I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old my Chunk Picker map is?](#map-age)
-10. [I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?](#lamps)
-11. [Why is the website telling me to do this task?](#details)
-12. [How do I tell the website that I made an exception to complete a quest before going to my starting chunk (Priest in Peril, Children of the Sun, Druidic Ritual, etc.)?](#quest-exceptions)
-13. [There's a monster that spawns within my chunks that typically isn't reachable (blocked from me by a fence or similar), but I have magic/range combat and telegrab runes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable via telegrab?](#unreachable-monsters)
-14. [I want to test something on my map (test-roll a chunk, change some of my rules, etc.). Is there a way to do this without messing up my map?](#test-mode)
+6. [What do Primary, Secondary, and Tertiary mean in the context of item sources or training methods?](#primary-secondary-tertiary)
+7. [The website is telling me to do a task for a certain skill, but I don't know how I can train that skill within my chunks. How do I check how I am able to train that skill?](#training-methods)
+8. [I saw someone else's map that had cool icons of a skull or a star on different chunks, how do I add these to my map?](#stickers)
+9. [How do I backlog a task that I can't/don't want to do?](#backlog)
+10. [I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old my Chunk Picker map is?](#map-age)
+11. [I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?](#lamps)
+12. [Why is the website telling me to do this task?](#details)
+13. [How do I tell the website that I made an exception to complete a quest before going to my starting chunk (Priest in Peril, Children of the Sun, Druidic Ritual, etc.)?](#quest-exceptions)
+14. [There's a monster that spawns within my chunks that typically isn't reachable (blocked from me by a fence or similar), but I have magic/range combat and telegrab runes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable via telegrab?](#unreachable-monsters)
+15. [I want to test something on my map (test-roll a chunk, change some of my rules, etc.). Is there a way to do this without messing up my map?](#test-mode)
 
 ***
 
@@ -73,20 +74,42 @@ For Supreme rules, everything that can be done within a chunk is basically done.
 
 When picking rules for your account, it's recommended that you pick a ruleset that you think you resonate most with, and adjust the rules to make them your own. Maybe you'll pick Xtreme, but remove requiring Skillcapes, or pick Vanilla and add Collection Log tasks. You can always change your rules after starting your account, too!
 
+<h2 id="primary-secondary-tertiary">
+6. What do Primary, Secondary, and Tertiary mean in the context of item sources or training methods?
+</h2>
+
+Primary, Secondary, and Tertiary refer to the availability of the item source or training method based on your rules and the level of consistency of the source/method.
+
+**Training Methods:**
+
+A Primary training method is a method that counts as a valid way to train a skill to any level. These are methods that give consistent xp (e.g. chopping a tree), or are methods that are enabled in your Chunk Rules (e.g. raking a farming patch). For processing skills, the items that are processed must have a Primary source as well.
+
+A Secondary training method is a method that doesn't give repeatable consistent xp (like raking a farming patch, unless that rule has been enabled), or are for processing skills where the processed items don't have a Primary source.
+
+A Tertiary training method is a method that is entirely random and isn't intentionally repeatable. This is mainly just xp from random events, and is not tracked at all by the Chunk Picker.
+
+**Item Sources:**
+
+A Primary item source is an item that can be obtained 100% of the time from an action, like buying it from a shop or getting a 100% drop (like dragon bones from a green dragon). It also could include item spawns (if the related Chunk Rule is enabled) or non-100% drop items, up to a certain threshold (if the Secondary Training Methods rule is adjusted above 1/1). This type of item allow for processing tasks to count as Primary training methods.
+
+A Secondary item source is an item that has a non-100% droprate from an action (like a 1/128 drop of iron ore from a skeleton), which must be above the selected threshold discussed in the previous paragraph. This type of item will still trigger tasks to obtain them or process them (like getting 15 Smithing to smelt the iron ore from the skeleton), but won't count as a valid method of training said skill.
+
+A Tertiary item source is an item that has a source that is entirely random and isn't intentionally repeatable. This includes items rewarded for completing random events, random gems from mining, bird nests from cutting trees, and similar. These items are not tracked at all by the Chunk Picker, and will not trigger any tasks.
+
 <h2 id="training-methods">
-6. The website is telling me to do a task for a certain skill, but I don't know how I can train that skill within my chunks. How do I check how I am able to train that skill?
+7. The website is telling me to do a task for a certain skill, but I don't know how I can train that skill within my chunks. How do I check how I am able to train that skill?
 </h2>
 
 Open the Activity Info window via the 'Activity Info' blue button at the top-middle of your screen. Click the 'Skills' tab if not already selected, scroll down to the skill in question, and click the 'View Methods' text to view your training methods. You can also click the (i) button ⓘ to view how you are able to do that training method specifically.
 
 <h2 id="stickers">
-7. I saw someone else's map that had cool icons of a skull or a star on different chunks, how do I add these to my map?
+8. I saw someone else's map that had cool icons of a skull or a star on different chunks, how do I add these to my map?
 </h2>
 
 These are Chunk Stickers! You can add a sticker to any chunk by hovering a chunk with your mouse, holding the Ctrl key, and clicking the tag icon 🏷️ that appears. You can also change the color or the icon from here, or set a note that will appear when you hover + Ctrl over the sticker on your map!
 
 <h2 id="backlog">
-8. How do I backlog a task that I can't/don't want to do?
+9. How do I backlog a task that I can't/don't want to do?
 </h2>
 
 If you find yourself backlogging many tasks, you might want to change your Rules to better fit your playstyle. Setting better rules to suit how you play is the easiest way to prevent having to backlog tasks, and makes everything easier in the long run.
@@ -96,7 +119,7 @@ If you need to backlog a bunch of tasks that all stem from a single source, like
 If you need to backlog a single task, click the sliders icon next to the task in your Active Tasks, then click Backlog in the menu that appears. You can unbacklog this task at any point in the future by opening the Backlog Panel just below your Active Tasks, clicking the sliders icon next to the task in question, and clicking Unbacklog in the menu that appears.
 
 <h2 id="map-age">
-9. I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old my Chunk Picker map is?
+10. I'm trying to join the OneChunkClan and I need a 14 days old map to join. How do I check how old my Chunk Picker map is?
 </h2>
 
 You can check how old your map is by clicking the cogwheel icon at the top-right of your screen, then selecting Chunk-Roll History in the dropdown. At the bottom of the window that opens is the date that your chunk picker map was created.
@@ -104,31 +127,31 @@ You can check how old your map is by clicking the cogwheel icon at the top-right
 If you haven't already joined, consider joining the OneChunkClan ingame!
 
 <h2 id="lamps">
-10. I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?
+11. I used random event lamps to lamp one of my skills up. How do I tell the website that I've done this so it starts showing me tasks for this skill?
 </h2>
 
 To set a skill that you have passively leveled (i.e. a skill that you have leveled via random event lamps), open the Activity Info window via the blue Activity Info button at the top-middle of your screen. On the skills tab, scroll to the skill in question and click the edit icon next to the skill. In the window that opens, enter the level you have lamped to in the top Passive Leveling input, then click Save Levels and Calculate Tasks via the button at the top of your Active Tasks. Doing this might present you with more Active Tasks, depending on what training methods you may now have unlocked and what tasks are now doable.
 
 <h2 id="details">
-11. Why is the website telling me to do this task?
+12. Why is the website telling me to do this task?
 </h2>
 
 While it would be impossible to answer why a task is being shown for every specific task, a good place to start looking to understand is Task Details. Task Details can be viewed by clicking the sliders icon next to the chunk, then selecting Details in the menu that appears. This window will show how you have access to the items and objects and more needed for the task, and will hopefully illuminate how the task is doable within your chunks.
 
 <h2 id="quest-exceptions">
-12. How do I tell the website that I made an exception to complete a quest before going to my starting chunk (Priest in Peril, Children of the Sun, Druidic Ritual, etc.)?
+13. How do I tell the website that I made an exception to complete a quest before going to my starting chunk (Priest in Peril, Children of the Sun, Druidic Ritual, etc.)?
 </h2>
 
 If you've made an exception to complete a quest outside your chunks, make sure you manually add the quest to your map so that the website can calculate your tasks accordingly. This can be done by clicking the "Manually Add To My Chunks" text below your Active Tasks, clicking the "Tasks" text, and then checking-off the task for completing the quest in question. After doing so, recalculate your Active Tasks and you're good to go! The website will now know that you've done this quest outside your chunks, and will give you tasks accordingly.
 
 <h2 id="unreachable-monsters">
-13. There's a monster that spawns within my chunks that typically isn't reachable (blocked from me by a fence or similar), but I have magic/range combat and telegrab runes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable via telegrab?
+14. There's a monster that spawns within my chunks that typically isn't reachable (blocked from me by a fence or similar), but I have magic/range combat and telegrab runes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable via telegrab?
 </h2>
 
 The chunk picker is intentionally not including this monster within your chunks because it is typically unreachable by standard means. Some people choose to allow monsters that can be ranged and their drops telegrabbed, while others don't, so the decision is left up to you. If you do want to add a monster that is out-of-reach to your tasks, follow the steps listed in the [answer to question 2](#wandering-monsters).
 
 <h2 id="test-mode">
-14. I want to test something on my map (test-roll a chunk, change some of my rules, etc.). Is there a way to do this without messing up my map?
+15. I want to test something on my map (test-roll a chunk, change some of my rules, etc.). Is there a way to do this without messing up my map?
 </h2>
 
 The chunk picker has a feature exactly for this actually! The feature is called Sandbox Mode, and enabling it lets you play around with your map, change rules, roll chunks, or anything else that you want to do! When in Sandbox Mode, none of your changes are saved, so it is perfect for doing something to your map that you don't want to actually keep.
