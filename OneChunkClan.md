@@ -1,6 +1,6 @@
 ## The OneChunkClan In-Game Clan Chat
 
-The OneChunkClan is the in-game clan chat that a lot of chunkers hang out in. To join the chat as a guest, go to the Guest Clan tab in-game and type 'OneChunkClan' to join. To join the chat as a full member, ask a mod in the chat to join once your Chunk Picker map is 14 days old.
+The OneChunkClan is the in-game clan chat that a lot of chunkers hang out in. To join the chat as a guest, go to the Guest Clan tab in-game and type 'OneChunkClan' to join. To join the chat as a full member, read the section further down this page about [Joining the Clan](#joining), then ask a mod in the chat to join once your Chunk Picker map is 14 days old and you've read the clan rules.
 
 ## Contents
 
@@ -30,20 +30,20 @@ Joining the Clan
 
 To join the clan as a permanent member, firstly be sure that you've read and understood the clan rules (listed above on this page). Once you've read the rules, if you are a chunk account or chunk-based account, and your Chunk Picker V2 map is 14 days old ([how do I check my map age?](https://github.com/source-chunk/chunk-picker-v2/wiki/FAQ#map-age)), ask a mod in the clan chat in-game if you can join.
 
-As of April 20th, 2025, there is a new system for joining the clan, since there's consistently more people wanting to join than available spots. This new system is called the Joining Pools.
+As of October 22nd, 2025, there is a new system for joining the clan, since there's consistently more people wanting to join than available spots. This new system is called the Joining Pools.
 
 ### What are the Joining Pools?
-The Joining Pools are our way of creating a queue-like system so that those that try to join the clan have a better chance of joining the longer they've been trying to. It works by using two pools of players: the Waiting Pool (players newly trying to join) and the Priority Pool (players who have been trying to join for multiple weeks).
+The Joining Pools are our way of creating a queue-like system so that those that try to join the clan have a guaranteed opportunity to join once it's their turn to do so. It works by using two pools of players: the Waiting Pool (players waiting to join) and the Priority Pool (players who have reached the top of the Waiting Pool and now get a chance to join).
 
-If you're a new player wanting to join the clan, and you meet the requirements to join (14 day old chunk picker map), ask a mod in the clan chat in-game to join and they'll place you in the Waiting Pool, where you can wait for your turn to join the clan. Every two weeks, everyone in the Waiting Pool is upgraded to the Priority Pool. If you're in the Priority Pool, you can ask a mod to join the clan at any time, as long as there is a free slot open.
+If you're a new player wanting to join the clan, and you meet the requirements to join (14 day old chunk picker map, read the Clan Rules), ask a mod in the clan chat in-game to join and they'll place you in the Waiting Pool, where you can wait for your turn to join the clan. Every two weeks, we kick some existing members of the clan due to inactivity ([read more below](#inactivity)), and then move a portion of people from the top of the Waiting Pool to the Priority Pool. This number is based on how many free spots we have in the clan at that current time.
 
-To check the current Priority Pool and Waiting Pool lists, or to see when the next Inactivity Kick or Upgrade Day is, check out the [Joining Pools Dashboard](https://source-chunk.github.io/chunk-picker-v2/?joining-pools).
+Once you're in the Priority Pool, you have a reserved spot in the clan to join; just ask a mod in the clan chat to join. You'll have 2 full weeks to join the clan from the Priority Pool, after which your name will be removed from the Pool entirely if you chose not to join during that period.
+
+To check the current Priority Pool and Waiting Pool lists, or to see when the next Inactivity Kick/Upgrade Day is, check out the [Joining Pools Dashboard](https://source-chunk.github.io/chunk-picker-v2/?joining-pools).
 
 **Please keep all discussion of joining the clan or the waiting pool to within the in-game clan chat. DO NOT message a moderator on Discord, message them directly in-game, or contact them in any other way about joining the clan/pool.**
 
 **The Inactivity Kick and Upgrade event are done whenever the mods have time to do so and at their own discretion. DO NOT ask why you haven't been upgraded to Priority Pool yet on an Upgrade Day, the mods will get to it when they have time to.**
-
-_Note: If you join the pools and haven't joined the clan within 60 days, your name may be removed from the pool as needed._
 
 <h2 id="ranks">
 Clan Ranks
@@ -86,9 +86,9 @@ Inactivity is determined through a combination of the WiseOldMan xp tracker webs
 
 | Rank        | Inactive Length |
 | :--------   | :-------        |
-| Opal        | 30 days         |
-| Sapphire    | 45 days         |
-| Emerald     | 60 days         |
+| Opal        | 21 days         |
+| Sapphire    | 30 days         |
+| Emerald     | 45 days         |
 | Ruby        | 60 days         |
 | Diamond     | 60 days         |
 | Dragonstone | 60 days         |
@@ -100,7 +100,7 @@ Inactivity is determined through a combination of the WiseOldMan xp tracker webs
 | Paladin     | 60 days         |
 | Adventurer  | 60 days         |
 
-These inactive lengths are subject to change if the moderator team deems it necessary. However, if any xp is gained every 30 days at minimum, you are almost certainly safe from becoming inactive.
+These inactive lengths are subject to change if the moderator team deems it necessary. However, if you're not an Opal rank, and any xp is gained every 30 days at minimum, you are almost certainly safe from becoming inactive.
 
 If you do get inactivity kicked at any time, you are more than welcome to rejoin the clan whenever you're actively playing again, with the only downside being that your clan rank will be reset. Note that you will need to go through the normal Joining Pools process again when rejoining at this current time.
 
