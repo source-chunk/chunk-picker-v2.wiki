@@ -90,7 +90,7 @@ A Tertiary training method is a method that is entirely random and isn't intenti
 
 **Item Sources:**
 
-A Primary item source is an item that can be obtained 100% of the time from an action, like buying it from a shop or getting a 100% drop (like dragon bones from a green dragon). It also could include item spawns (if the related Chunk Rule is enabled) or non-100% drop items, up to a certain threshold (if the Secondary Training Methods rule is adjusted above 1/1). This type of item allow for processing tasks to count as Primary training methods.
+A Primary item source is an item that can be obtained 100% of the time from an action, like buying it from a shop or getting a 100% drop (like dragon bones from a green dragon). It also could include item spawns (if the related Chunk Rule is enabled) or non-100% drop items, up to a certain threshold (if the Secondary Training Methods rule is adjusted above 1/1). This type of item allows for processing tasks to count as Primary training methods.
 
 A Secondary item source is an item that has a non-100% droprate from an action (like a 1/128 drop of iron ore from a skeleton), which must be above the selected threshold discussed in the previous paragraph. This type of item will still trigger tasks to obtain them or process them (like getting 15 Smithing to smelt the iron ore from the skeleton), but won't count as a valid method of training said skill.
 
