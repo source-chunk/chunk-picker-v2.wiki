@@ -8,7 +8,7 @@ This page will attempt to answer some common questions and problems that people 
 2. [There's a monster that spawns outside of my chunks and wanders into them sometimes. How do I tell the website that I can kill this monster, and to consider drops from it obtainable?](#wandering-monsters)
 3. [When rolling my next chunk, what counts as a rollable chunk? Do boats count as a valid way to roll a chunk?](#rollable-chunks)
 4. [The website is telling me to do a bunch of tasks related to Slayer, but my current Slayer task is one that I can't do. How do I tell the website that I can't train Slayer currently?](#slayer-locking)
-5. [What is the difference between Vanilla, Xtreme, and Supremes Rules?](#rulesets)
+5. [What is the difference between Vanilla, Xtreme, and Supreme Rules?](#rulesets)
 6. [What do Primary, Secondary, and Tertiary mean in the context of item sources or training methods?](#primary-secondary-tertiary)
 7. [The website is telling me to do a task for a certain skill, but I don't know how I can train that skill within my chunks. How do I check how I am able to train that skill?](#training-methods)
 8. [I saw someone else's map that had cool icons of a skull or a star on different chunks, how do I add these to my map?](#stickers)
@@ -61,7 +61,7 @@ As for undoing this action, and 'unlocking' Slayer again once you're able to com
 Do note that this won't work with some tasks, usually related to Slayer-Only caves or Slayer Point unlocks, since the website won't know if you had done them before becoming Slayer Locked or not. For these tasks, usually Backlogging the monster or task itself will work fine.
 
 <h2 id="rulesets">
-5. What is the difference between Vanilla, Xtreme, and Supremes Rules?
+5. What is the difference between Vanilla, Xtreme, and Supreme Rules?
 </h2>
 
 There are many differences between the 3 rulesets:
