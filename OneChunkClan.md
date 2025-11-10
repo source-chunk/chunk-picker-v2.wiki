@@ -94,8 +94,8 @@ Inactivity is determined through a combination of the WiseOldMan xp tracker webs
 | Dragonstone | 60 days         |
 | Onyx        | 60 days         |
 | Zenyte      | 60 days         |
-| Squire      | 45 days         |
-| Inquisitor  | 60 days         |
+| Squire      | 30 days         |
+| Inquisitor  | 45 days         |
 | Expert      | 60 days         |
 | Paladin     | 60 days         |
 | Adventurer  | 60 days         |
