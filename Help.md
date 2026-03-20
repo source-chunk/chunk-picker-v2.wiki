@@ -5,5 +5,7 @@ Need help with the Chunk Picker? Please select from the options below:
 * If you've found a bug or other issue with the Chunk Picker, and you've checked the FAQ already, please submit a [Bug Report](https://docs.google.com/forms/d/e/1FAIpQLSdmSyeMPMjuDxPrDKQHbCjJe0bXQOUwPYvyTeY_mrF-UrtmCQ/viewform?usp=sf_link) so we can fix the problem!
 * While you're here, check out the [Feature Documentation](./Features) if you're curious about in-depth information on all the features of the Chunk Picker!
 
-See also:
+***
+
+### In-Game Clan Page
 * [OneChunkClan Information](./OneChunkClan)
