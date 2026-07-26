@@ -16,4 +16,6 @@ The chunk picker website attempts to be an all-in-one tool for anyone playing a 
 
 This wiki will attempt to document anything and everything related to the chunk picker website, including a [Getting Started Guide](./Getting-Started), [Feature Documention](./Features), and [Frequently Asked Questions](./FAQ).
 
+Also see the [How To Search This Wiki](./How-To-Search-This-Wiki) page for instructions on how to find something on this wiki!
+
 If you think something is missing from the wiki, don't hesitate to reach out to me and let me know on discord at `whitecatblack`.
