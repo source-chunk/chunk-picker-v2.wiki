@@ -1,6 +1,7 @@
 * [Introduction](./Home)
 * [Getting Started Guide](./Getting-Started)
 * [Frequently Asked Questions](./FAQ)
+* [How To Search This Wiki](./How-To-Search-This-Wiki)
 * [Features](./Features)
   * [Map Overlays](./Map-Overlays)
   * [Unlocked/Selected Chunks Count](./Chunks-Count)
