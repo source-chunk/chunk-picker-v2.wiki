@@ -73,6 +73,8 @@ The current moderators of the clanchat are:
 * `ChunkiCinni` (Moderator)
 * `HUGE Chunks` (Moderator)
 * `kywenChunk` (Moderator, inactive)
+* `ChunkCasual` (Sheriff)
+* `Lady Chunky` (Sheriff)
 
 A list of all clan members and their respective mapcodes (as well as a bunch of others not in the clan) can be found at [/?maps-list](https://source-chunk.github.io/chunk-picker-v2/?maps-list).
 
